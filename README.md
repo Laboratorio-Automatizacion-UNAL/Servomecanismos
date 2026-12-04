@@ -17,7 +17,6 @@
   <a href="01-proyecto-academico/README.md"><b>Proyecto académico</b></a> ·
   <a href="02-proyecto-industrial/README.md"><b>Proyecto industrial</b></a> ·
   <a href="guias-pac-y-servomecanismos/README.md"><b>Guías de PAC y servos</b></a> ·
-  <a href="03-proyecto-maquina-etiquetadora/README.md">Proyecto Máquina Etiquetadora</a> ·
   <a href="recursos/glosario.md">Glosario</a>
 </p>
 
