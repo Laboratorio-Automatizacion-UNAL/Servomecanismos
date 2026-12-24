@@ -13,7 +13,7 @@ Una planta de manufactura en Colombia despacha sus productos en cajas de cartón
 
 El ritmo de producción (RP) lo escoge y justifica cada equipo. El enunciado 2026-2S indica que lo habitual es 5 < RP < 10 y que **se espera 10 ≤ RP ≤ 20 cajas/minuto**.
 
-## Arquitectura: todo corre en la máquina virtual
+## Arquitectura del entorno de simulación
 
 ```mermaid
 flowchart LR
@@ -73,20 +73,17 @@ Herramienta: [`herramientas/perfil_trapezoidal.py`](herramientas/perfil_trapezoi
 | Cierre | Mar 15 dic | Entrega del documento del proyecto industrial |
 
 > [!TIP]
-> Instala la máquina virtual **antes** de la semana 12. Son 37 archivos comprimidos y la descompresión toma tiempo; los problemas de instalación se resuelven mejor con anticipación.
+> Resuelve el acceso al software **antes** de la semana 12: revisa en la [guía de software y licencias](../guias-pac-y-servomecanismos/00-instalacion-software/01-software-y-licencias.md) con qué licencia vas a usar cada programa. Los problemas de instalación se resuelven mejor con anticipación.
 
 ## Archivos que necesitas
 
-Los archivos pesados se distribuyen por Google Classroom y no están en este repositorio.
-Puedes consultar el siguiente Drive para su descarga (https://drive.google.com/drive/folders/1z1yvjkO-WisY2mIZHOyFzvlU-J-FBsGl?usp=drive_link)
+Los archivos del curso se distribuyen por Google Classroom a los estudiantes inscritos y no están en este repositorio. El software no se distribuye: cada programa se obtiene con su licencia, como explica la [guía de software y licencias](../guias-pac-y-servomecanismos/00-instalacion-software/01-software-y-licencias.md).
 
 | Archivo | Dónde | Para qué |
 | --- | --- | --- |
-| `VM_DIGITAL-TWIN_WIN10X64.zip.001` … `.037` | Classroom (dos carpetas compartidas: partes 1–20 y 21–37) | Máquina virtual con todo el software |
-| `VMware-player-full-16.2.5-20904516.exe` | Classroom | Ejecutar la máquina virtual |
 | `BOX_FORMING_LADDER_RS32_logixEmulate.ACD` | Classroom, carpeta *Proyecto Industrial* | Programa Ladder base de la formadora |
-| `000 - CASE ERECTOR CYBER PHYSICAL SYSTEM` | Dentro de la VM: `Documentos\BOX_FORMING_CPS_CONTROL_EMULATED\BOX_FORMING_DIGITAL_TWIN-NX-12_V0.5` | Gemelo digital de la formadora |
-| *Logix 5000 Controllers Motion Instructions* (MOTION-RM002) | Classroom o [Rockwell Literature Library](https://literature.rockwellautomation.com) | Referencia de MAM, MAS, MAJ, MAH, MAG |
+| `000 - CASE ERECTOR CYBER PHYSICAL SYSTEM` | Classroom, carpeta *Proyecto Industrial* | Gemelo digital de la formadora |
+| *Logix 5000 Controllers Motion Instructions* (MOTION-RM002) | [Rockwell Literature Library](https://literature.rockwellautomation.com) | Referencia de MAM, MAS, MAJ, MAH, MAG |
 
 ## Entregables
 

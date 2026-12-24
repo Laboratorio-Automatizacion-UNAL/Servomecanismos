@@ -4,16 +4,16 @@
 
 Estas guías te llevan desde un computador sin nada instalado hasta el gemelo digital de la formadora de cajas moviéndose con un programa que corre en un controlador emulado. Al terminarlas sabrás:
 
-- poner a correr la máquina virtual del curso;
+- saber qué licencia tiene cada programa y dónde obtenerlo legalmente;
 - crear un controlador emulado, comunicarte con él y descargarle un programa;
 - programar y probar un rung en Ladder;
 - publicar los tags del controlador por OPC DA y conectarlos al gemelo en NX MCD.
 
 Con eso tienes todo lo necesario para el [proyecto industrial](../../02-proyecto-industrial/README.md) (Parte 1, formadora de cajas). Lo que aprendes aquí, más las [guías 0 a 6](../README.md), es la base para conectar por tu cuenta el gemelo de la etiquetadora con el PAC físico en el [Proyecto Máquina Etiquetadora](../../03-proyecto-maquina-etiquetadora/README.md) (Parte 2).
 
-## Qué hay en la máquina virtual
+## Software del entorno de simulación
 
-La máquina virtual `VM_DIGITAL-TWIN_WIN10X64` (Windows 10 de 64 bits) trae instalado:
+El proyecto industrial usa estos programas. Cómo obtener cada uno de forma legal está en la [guía 01 · Software y licencias](01-software-y-licencias.md):
 
 | Software | Versión | Función |
 | --- | --- | --- |
@@ -23,9 +23,6 @@ La máquina virtual `VM_DIGITAL-TWIN_WIN10X64` (Windows 10 de 64 bits) trae inst
 | OPC Test Client | — | Verificar que los tags del controlador se publican por OPC |
 | OPC Core Components | x86 y x64 | Librerías OPC DA para Windows 10 |
 | Siemens NX Mechatronics Concept Designer | NX 12, modelo v0.5 | Gemelo digital de la formadora de cajas |
-
-<p align="center"><img src="img/f03-escritorio-de-la-maquina-virtual.png" alt="Escritorio de la máquina virtual con el software instalado" width="520"></p>
-<p align="center"><sub><b>Figura 3.</b> Escritorio de la máquina virtual con el software instalado</sub></p>
 
 ## Requisitos del computador
 
@@ -37,27 +34,6 @@ Sirve un computador de escritorio o portátil con:
 | Disco libre | 100 GB (mejor en SSD) |
 | Procesador | Intel Core i5 de 6.ª generación o superior |
 | Sistema operativo | Windows 10 u 11 |
-| BIOS/UEFI | Virtualización habilitada (Intel VT-x / AMD-V) |
-
-<table>
-  <tr>
-    <td align="center">
-
-<p align="center"><img src="img/f01-computador-de-escritorio.png" alt="Computador de escritorio" width="220"></p>
-<p align="center"><sub><b>Figura 1.</b> Computador de escritorio</sub></p>
-
-</td>
-    <td align="center">
-
-<p align="center"><img src="img/f02-computador-portatil.png" alt="Computador portátil" width="240"></p>
-<p align="center"><sub><b>Figura 2.</b> Computador portátil</sub></p>
-
-</td>
-  </tr>
-</table>
-
-> [!IMPORTANT]
-> Si la máquina virtual no arranca o VMware indica que la virtualización no está disponible, revisa primero que esté habilitada en la BIOS del computador.
 
 ## Cómo encajan los programas
 
@@ -76,7 +52,7 @@ En el Proyecto Máquina Etiquetadora cambia una sola pieza: en vez de Logix Emul
 
 | # | Guía | Resultado |
 | --- | --- | --- |
-| 1 | [Máquina virtual](01-maquina-virtual.md) | VMware instalado, la VM arranca y el archivo base `.ACD` está en su carpeta |
+| 1 | [Software y licencias](01-software-y-licencias.md) | Sabes con qué licencia usas cada programa y lo obtuviste de su página oficial |
 | 2 | [Studio 5000, Logix Emulate y RSLinx](02-studio5000-emulate-rslinx.md) | Un controlador emulado, el driver de comunicación, un primer programa probado y el programa base de la formadora en *Remote Run* |
 | 3 | [OPC DA y gemelo en NX MCD](03-opc-da-y-nx-mcd.md) | Los tags se ven en OPC Test Client y el gemelo se mueve con el controlador |
 | 4 | [Problemas frecuentes](04-problemas-frecuentes.md) | Consulta cuando algo no funcione |
@@ -85,7 +61,7 @@ En el Proyecto Máquina Etiquetadora cambia una sola pieza: en vez de Logix Emul
 
 Antes de pasar al proyecto industrial, verifica:
 
-- [ ] La VM arranca y muestra el escritorio de Windows.
+- [ ] Tienes acceso, con licencia válida, a Studio 5000 v32, Logix Emulate, RSLinx Classic y NX MCD ([guía 01](01-software-y-licencias.md)).
 - [ ] Hiciste la prueba de arranque y parada en un controlador emulado (guía 2, parte C).
 - [ ] `BOX_FORMING_LADDER_RS32_logixEmulate.ACD` abre en Studio 5000 y está en *Remote Run* en el controlador emulado.
 - [ ] OPC Test Client muestra `Eje_X_Posicion_Actual`, `Eje_Y_Posicion_Actual` y `Eje_Z_Posicion_Actual` con calidad *Good*.

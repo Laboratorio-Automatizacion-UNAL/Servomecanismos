@@ -30,7 +30,7 @@ flowchart TB
 
 | Guía | Tema | Aprendes a | Hardware real |
 | --- | --- | --- | --- |
-| [00 · Instalación del software](00-instalacion-software/README.md) | Máquina virtual, Studio 5000, Logix Emulate, RSLinx, OPC DA y NX MCD | Dejar listo el entorno de simulación y el gemelo digital | No |
+| [00 · Instalación del software](00-instalacion-software/README.md) | Software y licencias, Studio 5000, Logix Emulate, RSLinx, OPC DA y NX MCD | Dejar listo el entorno de simulación y el gemelo digital | No |
 | [Guía 0 · Arquitectura y laboratorio](guia-0-arquitectura-y-laboratorio/README.md) | Control de movimiento, PLC y PAC, red del laboratorio, pirámide de automatización | Reconocer cada equipo de la estación y su papel | Observación |
 | [Guía 1 · Proyecto y módulos de E/S](guia-1-proyecto-y-modulos-io/README.md) | Proyecto en Studio 5000, controlador, CIP Sync, módulos 1769 | Crear el proyecto y configurar el hardware del PAC | Sí |
 | [Guía 2 · Drives y ejes](guia-2-drives-y-ejes/README.md) | Kinetix 350, grupo de movimiento, ejes CIP, catálogo del motor | Agregar los drives y los tres ejes y asociarles el motor | Sí |
@@ -56,7 +56,7 @@ El proyecto industrial se hace con el **controlador emulado** y el **gemelo de l
 
 | Orden | Guía | Para qué |
 | --- | --- | --- |
-| 1 | [00 · Instalación del software](00-instalacion-software/README.md) | Todo el proyecto corre en la máquina virtual |
+| 1 | [00 · Instalación del software](00-instalacion-software/README.md) | Obtener con licencia válida el software del proyecto |
 | 2 | [Guía 0](guia-0-arquitectura-y-laboratorio/README.md) | Entender la arquitectura PAC, drive, motor |
 | 3 | [Guía 4](guia-4-lenguajes-tags-y-estados-del-eje/README.md) | Leer el programa base: Ladder, tags, habilitación y paradas |
 | 4 | [Guía 5](guia-5-instrucciones-de-movimiento/README.md) | Completar los MAM y MAS de la formadora y leer las tendencias |

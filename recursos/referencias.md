@@ -51,7 +51,7 @@ Estos documentos son la base de las guías de este repositorio. Se distribuyen p
 
 ## Manuales del fabricante
 
-- *Logix 5000 Controllers Motion Instructions*, Rockwell Automation, MOTION-RM002. Disponible en Classroom y en [Rockwell Literature Library](https://literature.rockwellautomation.com).
+- *Logix 5000 Controllers Motion Instructions*, Rockwell Automation, MOTION-RM002. Disponible en [Rockwell Literature Library](https://literature.rockwellautomation.com).
 - Documentación en línea de las instrucciones de Studio 5000 Logix Designer: [MAM](https://www.rockwellautomation.com/en-us/docs/studio-5000-logix-designer/38-01/contents-ditamap/instruction-set/instructions/motion-axis-move--mam-.html) · [MAJ](https://www.rockwellautomation.com/en-hu/docs/studio-5000-logix-designer/37-00/contents-ditamap/instruction-set/instructions/motion-move-instructions/motion-axis-jog--maj-.html) · [MAS](https://www.rockwellautomation.com/en-fi/docs/studio-5000-logix-designer/37-00/contents-ditamap/instruction-set/instructions/motion-move-instructions/motion-axis-stop--mas-.html)
 - *Integrated Motion on the EtherNet/IP Network: Configuration and Startup*, Rockwell Automation, MOTION-UM003.
 - *Kinetix 350 Single-axis EtherNet/IP Servo Drives User Manual*, Rockwell Automation, 2097-UM002.

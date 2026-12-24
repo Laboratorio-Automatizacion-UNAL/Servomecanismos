@@ -45,26 +45,18 @@ Este esquema conecta con el Módulo 3 del curso: los lazos de posición, velocid
 
 La Arquitectura Integrada de Rockwell Automation cubre en una misma plataforma varias disciplinas de control. Reconocerlas te ayuda a saber qué tipo de problema tienes enfrente.
 
-<table>
-  <tr>
-    <td align="center" width="33%"><img src="img/f01-procesos-continuos.jpg" alt="Planta de proceso continuo" height="110"><br><b>Procesos continuos</b><br><sub>La materia prima entra y el producto sale sin interrupción. Ej.: control de temperatura de un horno.</sub></td>
-    <td align="center" width="33%"><img src="img/f02-control-discreto.jpg" alt="Línea de embotellado" height="110"><br><b>Control discreto</b><br><sub>Se manipulan unidades individuales con una secuencia de operaciones. Ej.: embotellado, mecanizado.</sub></td>
-    <td align="center" width="33%"><img src="img/f03-procesos-por-lotes.jpg" alt="Tanques de producción por lotes" height="110"><br><b>Procesos por lotes (<i>batch</i>)</b><br><sub>Recetas ejecutadas por etapas y lotes trazables. Ej.: alimentos, farmacéutica.</sub></td>
-  </tr>
-  <tr>
-    <td align="center"><img src="img/f04-control-de-movimiento.jpg" alt="Transportador de rodillos" height="110"><br><b>Control de movimiento</b><br><sub>Posición, velocidad y torque de ejes con servomotores. Es el foco de estas guías.</sub></td>
-    <td align="center"><img src="img/f05-control-de-variadores.jpg" alt="Planta de tratamiento de agua" height="110"><br><b>Control de variadores</b><br><sub>Velocidad y torque de motores con variadores de frecuencia. Ej.: bombas, ventiladores, bandas.</sub></td>
-    <td align="center"><img src="img/f06-seguridad-integrada.jpg" alt="Planta siderúrgica" height="110"><br><b>Seguridad integrada</b><br><sub>Funciones de seguridad (cortinas de luz, paros de emergencia) con controladores y drives certificados.</sub></td>
-  </tr>
-</table>
-
-<p align="center"><sub>Imágenes: Guía 0 (2015), material de Rockwell Automation.</sub></p>
+| Disciplina | Qué controla | Ejemplo |
+| --- | --- | --- |
+| **Procesos continuos** | La materia prima entra y el producto sale sin interrupción | Control de temperatura de un horno |
+| **Control discreto** | Unidades individuales con una secuencia de operaciones | Embotellado, mecanizado |
+| **Procesos por lotes (*batch*)** | Recetas ejecutadas por etapas y lotes trazables | Alimentos, farmacéutica |
+| **Control de movimiento** | Posición, velocidad y torque de ejes con servomotores. Es el foco de estas guías | Transportadores, máquinas de empaque |
+| **Control de variadores** | Velocidad y torque de motores con variadores de frecuencia | Bombas, ventiladores, bandas |
+| **Seguridad integrada** | Funciones de seguridad con controladores y drives certificados | Cortinas de luz, paros de emergencia |
 
 Las tecnologías de la plataforma son: **Logix** (controladores), **Kinetix** (control de movimiento), **PowerFlex** (variadores de frecuencia), **Stratix** (switches de red industrial) y **View** (HMI como PanelView).
 
 ## 3. PLC y PAC
-
-<p align="center"><img src="img/f07-programmable-automation-controller-pac.png" alt="Controladores de la familia CompactLogix" width="260"></p>
 
 Un **PLC** (*Programmable Logic Controller*) es un computador industrial programable que ejecuta lógica de control de forma cíclica y confiable; reemplazó a los tableros de relés. Un **PAC** (*Programmable Automation Controller*) es su evolución: mantiene la robustez del PLC y suma capacidades de un computador, como varias tareas, manejo de datos estructurados, comunicaciones abiertas y control de movimiento integrado.
 
@@ -80,8 +72,6 @@ Un **PLC** (*Programmable Logic Controller*) es un computador industrial program
 > En la industria la frontera es difusa y muchos fabricantes llaman PLC a lo que aquí se llama PAC (por ejemplo, el SIMATIC S7-1500 de Siemens). Lo importante es reconocer las capacidades, no el nombre.
 
 ## 4. El CompactLogix 5370 L3 · 1769-L30ERM
-
-<p align="center"><img src="img/f08-plataforma-compact-logix.png" alt="Controlador CompactLogix 5370 L3 con módulos de E/S" width="260"></p>
 
 Es el controlador de cada tablero del laboratorio. La "M" final de la referencia indica que tiene **control de movimiento integrado** sobre EtherNet/IP.
 
@@ -128,8 +118,6 @@ Esta distribución explica por qué, en la [guía 1](../guia-1-proyecto-y-modulo
 
 **Studio 5000 Logix Designer** es el entorno donde se configura el hardware, se escriben los programas, se configuran los ejes y se diagnostica el controlador en línea. Es la evolución de RSLogix 5000. Trabaja junto con **RSLinx Classic**, que maneja las comunicaciones entre el computador y los equipos de la red.
 
-<p align="center"><img src="img/f09-postulados-de-diseno-de-software.jpg" alt="Postulados de diseño de Studio 5000: organización del sistema, automatización modular, gestión de bibliotecas, información accionable, seguridad, gestión de dispositivos, ingeniería colaborativa, diseño virtual" width="70%"></p>
-
 ```mermaid
 flowchart LR
     PC["Studio 5000<br/>(proyecto .ACD)"] -- "descarga / en línea" --> LINX["RSLinx Classic<br/>(driver de red)"]
@@ -141,8 +129,7 @@ flowchart LR
 
 ## 6. La pirámide de automatización
 
-<p align="center"><img src="img/f10-estructura-jerarquica-de-automatizacion.png" alt="Estructura jerárquica de automatización: planeación, producción, ejecución, supervisión, control de grupo y unidad, campo, sensores y actuadores" width="70%"></p>
-<p align="center"><sub>Estructura jerárquica de automatización. Fuente: Kirrmann, H., <i>Industrial Automation</i>, EPFL, 2009, citado en la Guía 0.</sub></p>
+La estructura jerárquica de la automatización (Kirrmann, H., *Industrial Automation*, EPFL, 2009, citado en la Guía 0) organiza las funciones por niveles:
 
 | Nivel | Función | Equipos del laboratorio |
 | --- | --- | --- |

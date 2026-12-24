@@ -140,6 +140,13 @@ Fundamentos de mecanismos, electrónica análoga y digital, programación y cont
 
 Las novedades, documentos y asignaciones se publican en **Google Classroom** y se comunican al correo institucional. Se espera una actuación íntegra y responsable en el uso de referentes académicos y de herramientas de inteligencia artificial en documentos, análisis y diseños del curso.
 
+## Software y aviso legal
+
+- Cada programa del curso se usa con su licencia: en los equipos del laboratorio, con las licencias institucionales de la universidad o con las versiones gratuitas y de prueba oficiales. La [guía de software y licencias](guias-pac-y-servomecanismos/00-instalacion-software/01-software-y-licencias.md) indica la página oficial de cada uno.
+- Este repositorio no contiene ni enlaza instaladores, máquinas virtuales con software, archivos de licencia ni claves.
+- Los nombres de productos y marcas citados pertenecen a sus respectivos titulares y se mencionan solo para identificar los productos.
+- Si encuentras material de terceros sin la atribución debida, repórtalo con un *issue* para revisarlo.
+
 ## Material de apoyo
 
 - [Referencias, bibliografía y correspondencia con el material original](recursos/referencias.md)

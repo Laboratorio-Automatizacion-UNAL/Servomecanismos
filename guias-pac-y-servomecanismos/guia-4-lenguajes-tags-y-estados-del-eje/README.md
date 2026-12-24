@@ -92,10 +92,10 @@ En Studio 5000 estos símbolos se llaman así (no hay bobina negada; se usa un c
 Lenguaje textual de origen europeo, parecido al ensamblador; exige más conocimiento que Ladder o los lenguajes gráficos.
 
 <p align="center"><img src="img/f10-ejemplo-lista-de-instrucciones.png" alt="Ejemplo de lista de instrucciones" width="200"></p>
-<p align="center"><sub><b>Figura 10.</b> Ejemplo de lista de instrucciones</sub></p>
+<p align="center"><sub><b>Figura 3.</b> Ejemplo de lista de instrucciones</sub></p>
 
 <p align="center"><img src="img/f11-ejemplo-lista-de-instrucciones.jpg" alt="Ejemplo de lista de instrucciones" width="420"></p>
-<p align="center"><sub><b>Figura 11.</b> Ejemplo de lista de instrucciones</sub></p>
+<p align="center"><sub><b>Figura 4.</b> Ejemplo de lista de instrucciones</sub></p>
 
 > [!NOTE]
 > **Actualización respecto a 2015.** La lista de instrucciones (IL) se declaró obsoleta en la IEC 61131-3 edición 3 (2013) y se retiró en la edición 4 (2025). Studio 5000 no la usa.
@@ -105,30 +105,30 @@ Lenguaje textual de origen europeo, parecido al ensamblador; exige más conocimi
 Muy común en la industria de procesos. Describe el programa como bloques gráficos interconectados, como un circuito electrónico: es un flujo de señales entre elementos de procesamiento.
 
 <p align="center"><img src="img/f12-ejemplo-diagramas-de-bloques-funcionales.png" alt="Ejemplo de diagrama de bloques de funciones" width="420"></p>
-<p align="center"><sub><b>Figura 12.</b> Ejemplo de diagrama de bloques de funciones</sub></p>
+<p align="center"><sub><b>Figura 5.</b> Ejemplo de diagrama de bloques de funciones</sub></p>
 
 <p align="center"><img src="img/f13-ejemplo-diagramas-de-bloques-funcionales.png" alt="Ejemplo de diagrama de bloques de funciones" width="220"></p>
-<p align="center"><sub><b>Figura 13.</b> Ejemplo de diagrama de bloques de funciones</sub></p>
+<p align="center"><sub><b>Figura 6.</b> Ejemplo de diagrama de bloques de funciones</sub></p>
 
 #### Texto estructurado (ST)
 
 Lenguaje de alto nivel con raíces en Ada, Pascal y C. Tiene condicionales (`IF-THEN-ELSE`, `CASE`) y ciclos (`FOR`, `WHILE`, `REPEAT`), que se pueden anidar. Conviene para cálculos, algoritmos y máquinas de estado.
 
 <p align="center"><img src="img/f14-ejemplo-texto-estructurado.jpg" alt="Ejemplo de texto estructurado" width="420"></p>
-<p align="center"><sub><b>Figura 14.</b> Ejemplo de texto estructurado</sub></p>
+<p align="center"><sub><b>Figura 7.</b> Ejemplo de texto estructurado</sub></p>
 
 <p align="center"><img src="img/f15-ejemplo-texto-estructurado.png" alt="Ejemplo de texto estructurado" width="300"></p>
-<p align="center"><sub><b>Figura 15.</b> Ejemplo de texto estructurado</sub></p>
+<p align="center"><sub><b>Figura 8.</b> Ejemplo de texto estructurado</sub></p>
 
 #### Diagrama de funciones secuenciales (SFC)
 
 Describe gráficamente el comportamiento secuencial de un programa. Deriva de las redes de Petri y del Grafcet (IEC 60848). Tiene **pasos**, cada uno asociado a acciones, y **transiciones**: cuando la condición de una transición se cumple, se desactiva el paso anterior y se activa el siguiente. Cada acción se puede programar en cualquier lenguaje IEC, y puede haber secuencias alternativas o paralelas, como las de un proceso por lotes.
 
 <p align="center"><img src="img/f16-ejemplo-secuancial-flow-char-sfc.png" alt="Ejemplo de SFC" width="260"></p>
-<p align="center"><sub><b>Figura 16.</b> Ejemplo de SFC</sub></p>
+<p align="center"><sub><b>Figura 9.</b> Ejemplo de SFC</sub></p>
 
 <p align="center"><img src="img/f17-ejemplo-secuancial-flow-char-sfc.jpg" alt="Ejemplo de SFC con acciones" width="420"></p>
-<p align="center"><sub><b>Figura 17.</b> Ejemplo de SFC con acciones</sub></p>
+<p align="center"><sub><b>Figura 10.</b> Ejemplo de SFC con acciones</sub></p>
 
 | Lenguaje | Cuándo conviene |
 | --- | --- |
@@ -142,10 +142,10 @@ Describe gráficamente el comportamiento secuencial de un programa. Deriva de la
 - PAC 1769-L30ERM y computador con Studio 5000.
 
   <p align="center"><img src="img/f18-segmento-del-controlador-1769-l30rm.png" alt="Controlador 1769-L30ERM" width="320"></p>
-  <p align="center"><sub><b>Figura 18.</b> Controlador 1769-L30ERM</sub></p>
+  <p align="center"><sub><b>Figura 11.</b> Controlador 1769-L30ERM</sub></p>
 
   <p align="center"><img src="img/f19-software-studio-5000.jpg" alt="Studio 5000" width="320"></p>
-  <p align="center"><sub><b>Figura 19.</b> Studio 5000</sub></p>
+  <p align="center"><sub><b>Figura 12.</b> Studio 5000</sub></p>
 
 - Por cada eje: servomotor MPL-A230P-HJ72AA, cable de potencia (naranja), cable de realimentación (negro), filtro de línea a 110 V, cable Ethernet y drive Kinetix 350 2097-V31PR2-LM.
 
@@ -154,25 +154,25 @@ Describe gráficamente el comportamiento secuencial de un programa. Deriva de la
     <td align="center">
 
 <p align="center"><img src="img/f20-servomotor-mpl-a230p-hj72aa.jpg" alt="Servomotor MPL-A230P-HJ72AA" width="130"></p>
-<p align="center"><sub><b>Figura 20.</b> Servomotor MPL-A230P-HJ72AA</sub></p>
+<p align="center"><sub><b>Figura 13.</b> Servomotor MPL-A230P-HJ72AA</sub></p>
 
 </td>
     <td align="center">
 
 <p align="center"><img src="img/f21-cable-de-potencia.jpg" alt="Cable de potencia" width="150"></p>
-<p align="center"><sub><b>Figura 21.</b> Cable de potencia</sub></p>
+<p align="center"><sub><b>Figura 14.</b> Cable de potencia</sub></p>
 
 </td>
     <td align="center">
 
 <p align="center"><img src="img/f22-cable-para-conexion-del-encoder.png" alt="Cable de realimentación (encoder)" width="170"></p>
-<p align="center"><sub><b>Figura 22.</b> Cable de realimentación (encoder)</sub></p>
+<p align="center"><sub><b>Figura 15.</b> Cable de realimentación (encoder)</sub></p>
 
 </td>
     <td align="center">
 
 <p align="center"><img src="img/f26-driver-2097-v31pr2-lm.jpg" alt="Drive Kinetix 350 2097-V31PR2-LM" width="110"></p>
-<p align="center"><sub><b>Figura 26.</b> Drive Kinetix 350 2097-V31PR2-LM</sub></p>
+<p align="center"><sub><b>Figura 16.</b> Drive Kinetix 350 2097-V31PR2-LM</sub></p>
 
 </td>
   </tr>
@@ -180,19 +180,18 @@ Describe gráficamente el comportamiento secuencial de un programa. Deriva de la
     <td align="center">
 
 <p align="center"><img src="img/f23-pagina-11.jpg" alt="Filtro de línea" width="200"></p>
-<p align="center"><sub><b>Figura 23.</b> Filtro de línea</sub></p>
+<p align="center"><sub><b>Figura 17.</b> Filtro de línea</sub></p>
 
 </td>
     <td align="center">
 
 <p align="center"><img src="img/f24-filtro-de-linea-industrial-con-entrada.jpg" alt="Filtro de línea con clavija industrial de tres patas" width="200"></p>
-<p align="center"><sub><b>Figura 24.</b> Filtro de línea con clavija industrial de tres patas</sub></p>
+<p align="center"><sub><b>Figura 18.</b> Filtro de línea con clavija industrial de tres patas</sub></p>
 
 </td>
     <td align="center" colspan="2">
 
-<p align="center"><img src="img/f25-cable-ethernet.jpg" alt="Cable Ethernet" width="180"></p>
-<p align="center"><sub><b>Figura 25.</b> Cable Ethernet</sub></p>
+<p align="center"><sub>Cable Ethernet estándar (RJ45)</sub></p>
 
 </td>
   </tr>
@@ -203,7 +202,7 @@ Describe gráficamente el comportamiento secuencial de un programa. Deriva de la
 Las instrucciones de movimiento usan un tag de tipo `MOTION_INSTRUCTION`, donde el controlador guarda su estado mientras se ejecutan. **Cada instrucción necesita su propio tag.** En el ejemplo, `DriverMSO` guarda el estado del bloque MSO:
 
 <p align="center"><img src="img/f27-bloque-mso-con-etiqueta-drivermso-del.png" alt="Bloque MSO con su tag DriverMSO de tipo MOTION_INSTRUCTION" width="420"></p>
-<p align="center"><sub><b>Figura 27.</b> Bloque MSO con su tag DriverMSO de tipo MOTION_INSTRUCTION</sub></p>
+<p align="center"><sub><b>Figura 19.</b> Bloque MSO con su tag DriverMSO de tipo MOTION_INSTRUCTION</sub></p>
 
 Como hacen falta muchos tags, se puede crear un tipo de dato definido por el usuario que los agrupe (sección 5.5).
 
@@ -218,22 +217,22 @@ Como hacen falta muchos tags, se puede crear un tipo de dato definido por el usu
 | **MSF** · Motion Servo Off | Deshabilita el drive y abre el lazo | El controlador sigue leyendo la posición. Un eje en movimiento queda sin par: como el motor del laboratorio no tiene freno, sigue girando hasta detenerse por fricción |
 
 <p align="center"><img src="img/f28-bloque-motion-group-stop.png" alt="Bloque MGS (Motion Group Stop)" width="440"></p>
-<p align="center"><sub><b>Figura 28.</b> Bloque MGS (Motion Group Stop)</sub></p>
+<p align="center"><sub><b>Figura 20.</b> Bloque MGS (Motion Group Stop)</sub></p>
 
 <p align="center"><img src="img/f29-bloque-motion-group-shutdown-reset.png" alt="Bloque MGSR (Motion Group Shutdown Reset)" width="480"></p>
-<p align="center"><sub><b>Figura 29.</b> Bloque MGSR (Motion Group Shutdown Reset)</sub></p>
+<p align="center"><sub><b>Figura 21.</b> Bloque MGSR (Motion Group Shutdown Reset)</sub></p>
 
 <p align="center"><img src="img/f30-bloque-motion-axis-fault-reset.png" alt="Bloque MAFR (Motion Axis Fault Reset)" width="460"></p>
-<p align="center"><sub><b>Figura 30.</b> Bloque MAFR (Motion Axis Fault Reset)</sub></p>
+<p align="center"><sub><b>Figura 22.</b> Bloque MAFR (Motion Axis Fault Reset)</sub></p>
 
 <p align="center"><img src="img/f31-bloque-motion-axis-shutdown-reset.png" alt="Bloque MASR (Motion Axis Shutdown Reset)" width="460"></p>
-<p align="center"><sub><b>Figura 31.</b> Bloque MASR (Motion Axis Shutdown Reset)</sub></p>
+<p align="center"><sub><b>Figura 23.</b> Bloque MASR (Motion Axis Shutdown Reset)</sub></p>
 
 <p align="center"><img src="img/f32-bloque-motion-servo-on.png" alt="Bloque MSO (Motion Servo On)" width="460"></p>
-<p align="center"><sub><b>Figura 32.</b> Bloque MSO (Motion Servo On)</sub></p>
+<p align="center"><sub><b>Figura 24.</b> Bloque MSO (Motion Servo On)</sub></p>
 
 <p align="center"><img src="img/f33-bloque-motion-servo-off.png" alt="Bloque MSF (Motion Servo Off)" width="460"></p>
-<p align="center"><sub><b>Figura 33.</b> Bloque MSF (Motion Servo Off)</sub></p>
+<p align="center"><sub><b>Figura 25.</b> Bloque MSF (Motion Servo Off)</sub></p>
 
 ### Modelo simplificado de estados de un eje
 
@@ -280,19 +279,19 @@ En el árbol, **Tasks → MainTask → MainProgram** tiene dos elementos: **Prog
 1. Abre **Program Tags**:
 
    <p align="center"><img src="img/f34-pantalla-program-tags.jpg" alt="Ventana Program Tags" width="760"></p>
-   <p align="center"><sub><b>Figura 34.</b> Ventana Program Tags</sub></p>
+   <p align="center"><sub><b>Figura 26.</b> Ventana Program Tags</sub></p>
 
 2. En la parte inferior hay dos pestañas: **Monitor Tags** solo muestra los valores; para crear o modificar variables usa **Edit Tags**.
 
    <p align="center"><img src="img/f35-pestanas-ventana-program-tags.png" alt="Pestañas Monitor Tags y Edit Tags" width="760"></p>
-   <p align="center"><sub><b>Figura 35.</b> Pestañas Monitor Tags y Edit Tags</sub></p>
+   <p align="center"><sub><b>Figura 27.</b> Pestañas Monitor Tags y Edit Tags</sub></p>
 
    Aquí crearás las variables del programa y su relación con los bits de las entradas y salidas.
 
 3. Abre **MainRoutine**. Aquí se escribe el programa en Ladder.
 
    <p align="center"><img src="img/f36-pantalla-mainroutine.jpg" alt="Ventana MainRoutine" width="760"></p>
-   <p align="center"><sub><b>Figura 36.</b> Ventana MainRoutine</sub></p>
+   <p align="center"><sub><b>Figura 28.</b> Ventana MainRoutine</sub></p>
 
    El rung 0 tiene una **e** a la izquierda: indica un error, porque el rung está vacío. Solo se programa en los rungs numerados; el último, sin número, marca el final del programa (*End*). Los rungs nuevos se numeran 1, 2, 3…
 
@@ -308,22 +307,22 @@ Un tag interno no está asociado a una entrada física: se acciona desde el soft
 1. En **Edit Tags**, escribe el nombre en *Name*: `STOP_ALL`.
 
    <p align="center"><img src="img/f37-nombre-de-variable-virtual-stop-all.jpg" alt="Nombre del tag STOP_ALL" width="760"></p>
-   <p align="center"><sub><b>Figura 37.</b> Nombre del tag STOP_ALL</sub></p>
+   <p align="center"><sub><b>Figura 29.</b> Nombre del tag STOP_ALL</sub></p>
 
 2. En *Data Type*, pulsa el botón <img src="img/f38-pagina-17.png" alt="botón de selección" height="22"> y escoge **BOOL** (es una variable de encendido y apagado). También puedes escribir `BOOL`.
 
    <p align="center"><img src="img/f39-tipo-de-variable-para-el-stop.jpg" alt="Selección del tipo BOOL para STOP_ALL" width="760"></p>
-   <p align="center"><sub><b>Figura 39.</b> Selección del tipo BOOL para STOP_ALL</sub></p>
+   <p align="center"><sub><b>Figura 30.</b> Selección del tipo BOOL para STOP_ALL</sub></p>
 
 3. En *Description* escribe para qué sirve; aparecerá sobre el contacto en Ladder, así que sé concreto. En *External Access* deja **Read/Write**: así el tag se puede leer y escribir desde fuera del programa.
 
    <p align="center"><img src="img/f40-descripcion-variable-stop-all.png" alt="Descripción de STOP_ALL" width="620"></p>
-   <p align="center"><sub><b>Figura 40.</b> Descripción de STOP_ALL</sub></p>
+   <p align="center"><sub><b>Figura 31.</b> Descripción de STOP_ALL</sub></p>
 
 4. Crea igual `START_ALL`, que arranca todo el proceso:
 
    <p align="center"><img src="img/f41-creacion-de-la-variable-star-all.jpg" alt="Creación de START_ALL" width="760"></p>
-   <p align="center"><sub><b>Figura 41.</b> Creación de START_ALL</sub></p>
+   <p align="center"><sub><b>Figura 32.</b> Creación de START_ALL</sub></p>
 
    > [!NOTE]
    > **Corrección a la guía de 2015.** El texto original escribe `STAR_ALL`; el nombre correcto, y el que aparece en las capturas, es `START_ALL`.
@@ -331,7 +330,7 @@ Un tag interno no está asociado a una entrada física: se acciona desde el soft
 5. Crea `FaultResetBtn`, que reinicia las fallas del sistema. Los tres tags internos quedan así:
 
    <p align="center"><img src="img/f42-variables-virtuales-creadas-correctamente.jpg" alt="Los tres tags internos creados" width="760"></p>
-   <p align="center"><sub><b>Figura 42.</b> Los tres tags internos creados</sub></p>
+   <p align="center"><sub><b>Figura 33.</b> Los tres tags internos creados</sub></p>
 
 | Tag | Función |
 | --- | --- |
@@ -346,34 +345,34 @@ Un **alias** es un nombre legible para una dirección física. En vez de program
 1. Escribe `Parada_Emergencia` en *Name*. En la columna *Alias For*, haz clic en la celda y luego en el botón <img src="img/f43-pagina-19.png" alt="botón desplegable" height="22">. Se abre el selector de bits (para cerrarlo, haz clic en la fila vacía bajo el último tag).
 
    <p align="center"><img src="img/f44-ventana-emergente-correlacion-de-bits.jpg" alt="Selector de bits de Alias For" width="760"></p>
-   <p align="center"><sub><b>Figura 44.</b> Selector de bits de Alias For</sub></p>
+   <p align="center"><sub><b>Figura 34.</b> Selector de bits de Alias For</sub></p>
 
 2. Como se configuró en la guía 1, el slot 4 son las entradas digitales y el slot 5 las salidas. Ubica el módulo de entradas (la parada es un pulsador físico):
 
    <p align="center"><img src="img/f45-seleccion-del-modulo-de-entradas-digitales.jpg" alt="Selección del módulo de entradas digitales" width="760"></p>
-   <p align="center"><sub><b>Figura 45.</b> Selección del módulo de entradas digitales</sub></p>
+   <p align="center"><sub><b>Figura 35.</b> Selección del módulo de entradas digitales</sub></p>
 
 3. Expande el módulo con <img src="img/f46-pagina-19.png" alt="botón expandir" height="22"> y escoge **Local:4:I.Data**, donde están los bits de entrada (`Local:4:I.Fault` contiene las fallas del módulo):
 
    <p align="center"><img src="img/f47-ventana-con-los-bit-disponibles-para.jpg" alt="Bits disponibles de Local:4:I.Data" width="760"></p>
-   <p align="center"><sub><b>Figura 47.</b> Bits disponibles de Local:4:I.Data</sub></p>
+   <p align="center"><sub><b>Figura 36.</b> Bits disponibles de Local:4:I.Data</sub></p>
 
 4. Haz clic en el bit **0**. El bit queda "hundido": ya está asignado a un tag.
 
    <p align="center"><img src="img/f48-seleccion-del-bit-para-la-variable.jpg" alt="Bit 0 asignado a Parada_Emergencia" width="760"></p>
-   <p align="center"><sub><b>Figura 48.</b> Bit 0 asignado a Parada_Emergencia</sub></p>
+   <p align="center"><sub><b>Figura 37.</b> Bit 0 asignado a Parada_Emergencia</sub></p>
 
 5. Crea los alias de `Servo_On` (energiza los servomotores) y `Servo_Off` (los desenergiza) con otros bits de entrada. **No asignes el mismo bit a dos tags.**
 
 6. Crea las salidas con el módulo del slot 5 (`Local:5:O.Data`). `Testigo` es una salida que enciende un piloto:
 
    <p align="center"><img src="img/f49-declaracion-de-la-variable-de-salida.jpg" alt="Alias de la salida Testigo" width="760"></p>
-   <p align="center"><sub><b>Figura 49.</b> Alias de la salida Testigo</sub></p>
+   <p align="center"><sub><b>Figura 38.</b> Alias de la salida Testigo</sub></p>
 
 7. Al terminar, *Program Tags* queda así:
 
    <p align="center"><img src="img/f50-ventana-program-tags-con-la-declaracion.jpg" alt="Program Tags con todos los tags declarados" width="760"></p>
-   <p align="center"><sub><b>Figura 50.</b> Program Tags con todos los tags declarados</sub></p>
+   <p align="center"><sub><b>Figura 39.</b> Program Tags con todos los tags declarados</sub></p>
 
 Asignación usada en esta guía:
 
@@ -395,7 +394,7 @@ Asignación usada en esta guía:
 Vuelve a **MainRoutine**. Sobre el rung está la barra de instrucciones, agrupada por pestañas:
 
 <p align="center"><img src="img/f51-reconocimientos-de-componentes-del-lenguaje-ladder.png" alt="Editor Ladder: rung 0 y barra de instrucciones" width="760"></p>
-<p align="center"><sub><b>Figura 51.</b> Editor Ladder: rung 0 y barra de instrucciones</sub></p>
+<p align="center"><sub><b>Figura 40.</b> Editor Ladder: rung 0 y barra de instrucciones</sub></p>
 
 Los primeros íconos que usarás (pestaña *Favorites*):
 
@@ -414,161 +413,161 @@ Los contactos (condiciones) van a la izquierda del rung y las salidas e instrucc
 1. Con el rung 0 seleccionado, haz clic en *Examine On* (o arrástralo sobre el rung):
 
    <p align="center"><img src="img/f57-postura-del-examine-on-sobre-el.png" alt="Examine On sobre el rung 0" width="760"></p>
-   <p align="center"><sub><b>Figura 57.</b> Examine On sobre el rung 0</sub></p>
+   <p align="center"><sub><b>Figura 41.</b> Examine On sobre el rung 0</sub></p>
 
 2. Haz clic en el signo **?** sobre el contacto y escoge el tag. Doble clic en `STOP_ALL`:
 
    <p align="center"><img src="img/f58-asignacion-de-variable-a-la-entrada.jpg" alt="Asignación del tag STOP_ALL al contacto" width="760"></p>
-   <p align="center"><sub><b>Figura 58.</b> Asignación del tag STOP_ALL al contacto</sub></p>
+   <p align="center"><sub><b>Figura 42.</b> Asignación del tag STOP_ALL al contacto</sub></p>
 
 3. Agrega un *Branch* para que el rung se active por dos caminos: el botón interno `STOP_ALL` **o** el pulsador físico `Parada_Emergencia`. Haz clic antes del contacto y luego en el ícono de *Branch*:
 
    <p align="center"><img src="img/f59-icono-correspondiente-al-branch.png" alt="Ícono Branch" width="760"></p>
-   <p align="center"><sub><b>Figura 59.</b> Ícono Branch</sub></p>
+   <p align="center"><sub><b>Figura 43.</b> Ícono Branch</sub></p>
 
    <p align="center"><img src="img/f60-branch-implementado.jpg" alt="Branch insertado" width="760"></p>
-   <p align="center"><sub><b>Figura 60.</b> Branch insertado</sub></p>
+   <p align="center"><sub><b>Figura 44.</b> Branch insertado</sub></p>
 
 4. Para ubicar la rama, haz clic sobre ella; con la parte azul más gruesa seleccionada, arrástrala hasta después del contacto y suelta.
 5. Dentro de la rama agrega un *Examine Off* con el tag `Parada_Emergencia`:
 
    <p align="center"><img src="img/f61-branch-con-examine-off-correlacionado-con.jpg" alt="Branch con Examine Off de Parada_Emergencia" width="760"></p>
-   <p align="center"><sub><b>Figura 61.</b> Branch con Examine Off de Parada_Emergencia</sub></p>
+   <p align="center"><sub><b>Figura 45.</b> Branch con Examine Off de Parada_Emergencia</sub></p>
 
    El pulsador de parada es **normalmente cerrado**: en reposo la entrada vale 1 y al pulsarlo vale 0. Por eso se examina con **XIO**: el rung se hace verdadero cuando alguien pulsa la parada **o** cuando se corta el cable. Una falla del cableado detiene la máquina en lugar de dejarla sin parada.
 
 6. Las instrucciones de movimiento están en las pestañas **Motion State** y **Motion Group**:
 
    <p align="center"><img src="img/f62-grupos-de-bloques-funcionales-motion-state.png" alt="Pestaña Motion State" width="760"></p>
-   <p align="center"><sub><b>Figura 62.</b> Pestaña Motion State</sub></p>
+   <p align="center"><sub><b>Figura 46.</b> Pestaña Motion State</sub></p>
 
    <p align="center"><img src="img/f63-grupos-de-bloques-funcionales-motion-group.png" alt="Pestaña Motion Group" width="760"></p>
-   <p align="center"><sub><b>Figura 63.</b> Pestaña Motion Group</sub></p>
+   <p align="center"><sub><b>Figura 47.</b> Pestaña Motion Group</sub></p>
 
    Si no ves esas pestañas, desplázate con las flechas <img src="img/f64-pagina-24.png" alt="flechas de las pestañas" height="22"> al final de la barra.
 
 7. De la pestaña *Motion Group* agrega **MGSD** al final del rung (es una salida que depende de los dos pulsadores de parada):
 
    <p align="center"><img src="img/f65-implementacion-del-bloque-motion-group-shutdown.jpg" alt="Bloque MGSD en el rung 0" width="760"></p>
-   <p align="center"><sub><b>Figura 65.</b> Bloque MGSD en el rung 0</sub></p>
+   <p align="center"><sub><b>Figura 48.</b> Bloque MGSD en el rung 0</sub></p>
 
 8. En *Group* escoge el grupo de movimiento creado en la guía 2:
 
    <p align="center"><img src="img/f66-seleccion-del-group-creado-con-anterioridad.jpg" alt="Selección del grupo en el MGSD" width="760"></p>
-   <p align="center"><sub><b>Figura 66.</b> Selección del grupo en el MGSD</sub></p>
+   <p align="center"><sub><b>Figura 49.</b> Selección del grupo en el MGSD</sub></p>
 
 9. Crea el tag `MOTION_INSTRUCTION` del bloque. Hay dos caminos: crear un tag suelto por instrucción, o una estructura que agrupe los de varios bloques (sección 6.9). Aquí se crea suelto: en *Motion Control* escribe el nombre (`DriverMGSD`) y pulsa Enter.
 
    <p align="center"><img src="img/f67-nombre-de-dato-seleccionado-para-el.jpg" alt="Nombre del tag del MGSD" width="760"></p>
-   <p align="center"><sub><b>Figura 67.</b> Nombre del tag del MGSD</sub></p>
+   <p align="center"><sub><b>Figura 50.</b> Nombre del tag del MGSD</sub></p>
 
 10. Clic derecho sobre el nombre → **New "DriverMGSD"**:
 
     <p align="center"><img src="img/f68-creacion-nuevo-dato-de-tipo-motion.jpg" alt="Menú New Tag sobre el nombre" width="760"></p>
-    <p align="center"><sub><b>Figura 68.</b> Menú New Tag sobre el nombre</sub></p>
+    <p align="center"><sub><b>Figura 51.</b> Menú New Tag sobre el nombre</sub></p>
 
 11. Se abre *New Tag*:
 
     <p align="center"><img src="img/f69-creacion-de-un-nuevo-dato-de.jpg" alt="Ventana New Tag del tag MOTION_INSTRUCTION" width="760"></p>
-    <p align="center"><sub><b>Figura 69.</b> Ventana New Tag del tag MOTION_INSTRUCTION</sub></p>
+    <p align="center"><sub><b>Figura 52.</b> Ventana New Tag del tag MOTION_INSTRUCTION</sub></p>
 
 12. Escribe una descripción, verifica *Read/Write* y pulsa **Create**:
 
     <p align="center"><img src="img/f70-configuracion-y-creacion-de-la-variable.jpg" alt="Configuración del tag DriverMGSD" width="700"></p>
-    <p align="center"><sub><b>Figura 70.</b> Configuración del tag DriverMGSD</sub></p>
+    <p align="center"><sub><b>Figura 53.</b> Configuración del tag DriverMGSD</sub></p>
 
 13. Agrega un *Branch* sobre el MGSD para poner otro bloque en paralelo:
 
     <p align="center"><img src="img/f71-branch-sobre-el-bloque-mgsd-para.jpg" alt="Branch sobre el MGSD" width="760"></p>
-    <p align="center"><sub><b>Figura 71.</b> Branch sobre el MGSD</sub></p>
+    <p align="center"><sub><b>Figura 54.</b> Branch sobre el MGSD</sub></p>
 
 14. Agrega **MGS** (*Motion Group Stop*) en la rama: igual que antes, pero haciendo clic después del MGSD y arrastrando la parte azul hasta antes del MGSD.
 
     <p align="center"><img src="img/f72-bloque-motion-group-stop-mgs-siendo.jpg" alt="MGS arrastrado a la rama" width="760"></p>
-    <p align="center"><sub><b>Figura 72.</b> MGS arrastrado a la rama</sub></p>
+    <p align="center"><sub><b>Figura 55.</b> MGS arrastrado a la rama</sub></p>
 
 15. Configura el MGS: grupo, nombre del tag (`DriverMGS`), creación del tag y su configuración:
 
     <p align="center"><img src="img/f73-seleccion-del-group-correspondiente.jpg" alt="Selección del grupo en el MGS" width="760"></p>
-    <p align="center"><sub><b>Figura 73.</b> Selección del grupo en el MGS</sub></p>
+    <p align="center"><sub><b>Figura 56.</b> Selección del grupo en el MGS</sub></p>
 
     <p align="center"><img src="img/f74-declaracion-del-nombre-de-variable-para.jpg" alt="Nombre del tag del MGS" width="760"></p>
-    <p align="center"><sub><b>Figura 74.</b> Nombre del tag del MGS</sub></p>
+    <p align="center"><sub><b>Figura 57.</b> Nombre del tag del MGS</sub></p>
 
     <p align="center"><img src="img/f75-creacion-del-nuevo-tipo-de-dato.jpg" alt="Creación del tag DriverMGS" width="760"></p>
-    <p align="center"><sub><b>Figura 75.</b> Creación del tag DriverMGS</sub></p>
+    <p align="center"><sub><b>Figura 58.</b> Creación del tag DriverMGS</sub></p>
 
     <p align="center"><img src="img/f76-creacion-y-configuracion-de-la-variable.jpg" alt="Configuración del tag DriverMGS" width="760"></p>
-    <p align="center"><sub><b>Figura 76.</b> Configuración del tag DriverMGS</sub></p>
+    <p align="center"><sub><b>Figura 59.</b> Configuración del tag DriverMGS</sub></p>
 
 16. En *Stop Mode* escoge **Fast Stop**: los ejes se detienen con la desaceleración máxima y el servo sigue activo.
 
     <p align="center"><img src="img/f77-seleccion-del-stop-mode.jpg" alt="Selección del Stop Mode del MGS" width="760"></p>
-    <p align="center"><sub><b>Figura 77.</b> Selección del Stop Mode del MGS</sub></p>
+    <p align="center"><sub><b>Figura 60.</b> Selección del Stop Mode del MGS</sub></p>
 
 ### 6.3 Rung 1: arranque
 
 1. Agrega un rung nuevo. Para volver a ver los contactos, abre la pestaña *Favorites*.
 
    <p align="center"><img src="img/f78-procedimiento-para-agregar-un-nuevo-escalon.jpg" alt="Agregar un rung nuevo" width="760"></p>
-   <p align="center"><sub><b>Figura 78.</b> Agregar un rung nuevo</sub></p>
+   <p align="center"><sub><b>Figura 61.</b> Agregar un rung nuevo</sub></p>
 
 2. Agrega un *Examine On* con `START_ALL`:
 
    <p align="center"><img src="img/f79-ventana-con-la-un-nuevo-examine.jpg" alt="Examine On de START_ALL en el rung 1" width="760"></p>
-   <p align="center"><sub><b>Figura 79.</b> Examine On de START_ALL en el rung 1</sub></p>
+   <p align="center"><sub><b>Figura 62.</b> Examine On de START_ALL en el rung 1</sub></p>
 
 3. Agrega **MGSR** (pestaña *Motion Group*) y configúralo igual que el MGSD, con su propio tag:
 
    <p align="center"><img src="img/f80-seleccion-del-group-para-el-bloque.jpg" alt="Selección del grupo en el MGSR" width="760"></p>
-   <p align="center"><sub><b>Figura 80.</b> Selección del grupo en el MGSR</sub></p>
+   <p align="center"><sub><b>Figura 63.</b> Selección del grupo en el MGSR</sub></p>
 
    <p align="center"><img src="img/f81-nombre-de-la-variable-utilizada-en.jpg" alt="Nombre del tag del MGSR" width="760"></p>
-   <p align="center"><sub><b>Figura 81.</b> Nombre del tag del MGSR</sub></p>
+   <p align="center"><sub><b>Figura 64.</b> Nombre del tag del MGSR</sub></p>
 
    <p align="center"><img src="img/f82-configuracion-del-tipo-de-dato-creado.jpg" alt="Configuración del tag del MGSR" width="760"></p>
-   <p align="center"><sub><b>Figura 82.</b> Configuración del tag del MGSR</sub></p>
+   <p align="center"><sub><b>Figura 65.</b> Configuración del tag del MGSR</sub></p>
 
 ### 6.4 Rung 2: reinicio de fallas
 
 1. Agrega un rung nuevo:
 
    <p align="center"><img src="img/f83-nuevo-escalon-para-la-implementacion-del.jpg" alt="Rung nuevo para el reinicio de fallas" width="760"></p>
-   <p align="center"><sub><b>Figura 83.</b> Rung nuevo para el reinicio de fallas</sub></p>
+   <p align="center"><sub><b>Figura 66.</b> Rung nuevo para el reinicio de fallas</sub></p>
 
 2. Agrega un *Examine On* con `FaultResetBtn` y el bloque **MAFR** (pestaña *Motion State*):
 
    <p align="center"><img src="img/f84-nuevo-examine-on-relacionado-con-faultresetbtn.jpg" alt="Examine On de FaultResetBtn y bloque MAFR" width="760"></p>
-   <p align="center"><sub><b>Figura 84.</b> Examine On de FaultResetBtn y bloque MAFR</sub></p>
+   <p align="center"><sub><b>Figura 67.</b> Examine On de FaultResetBtn y bloque MAFR</sub></p>
 
 3. Agrega un *Branch* sobre el MAFR y pon en él el bloque **MASR**:
 
    <p align="center"><img src="img/f85-branch-sobre-el-mafr-con-el.png" alt="Branch con MAFR y MASR" width="760"></p>
-   <p align="center"><sub><b>Figura 85.</b> Branch con MAFR y MASR</sub></p>
+   <p align="center"><sub><b>Figura 68.</b> Branch con MAFR y MASR</sub></p>
 
 4. En *Axis* del MAFR escoge el eje cuyas fallas se reinician. Se muestra el eje X; haz un rung igual (MAFR + MASR) para cada uno de los otros dos ejes.
 
    <p align="center"><img src="img/f86-seleccion-del-eje-sobre-el-que.png" alt="Selección del eje en el MAFR" width="760"></p>
-   <p align="center"><sub><b>Figura 86.</b> Selección del eje en el MAFR</sub></p>
+   <p align="center"><sub><b>Figura 69.</b> Selección del eje en el MAFR</sub></p>
 
 5. Crea el tag del MAFR:
 
    <p align="center"><img src="img/f87-nombre-de-la-variable-que-sera.png" alt="Nombre del tag del MAFR" width="760"></p>
-   <p align="center"><sub><b>Figura 87.</b> Nombre del tag del MAFR</sub></p>
+   <p align="center"><sub><b>Figura 70.</b> Nombre del tag del MAFR</sub></p>
 
    <p align="center"><img src="img/f88-nueva-variable-de-tipo-motion-instruccion.png" alt="Creación del tag del MAFR" width="760"></p>
-   <p align="center"><sub><b>Figura 88.</b> Creación del tag del MAFR</sub></p>
+   <p align="center"><sub><b>Figura 71.</b> Creación del tag del MAFR</sub></p>
 
    <p align="center"><img src="img/f89-configuracion-de-variable-para-el-bloque.jpg" alt="Configuración del tag del MAFR" width="760"></p>
-   <p align="center"><sub><b>Figura 89.</b> Configuración del tag del MAFR</sub></p>
+   <p align="center"><sub><b>Figura 72.</b> Configuración del tag del MAFR</sub></p>
 
 6. Crea el tag del MASR:
 
    <p align="center"><img src="img/f90-nombre-de-variable-que-sera-usado.jpg" alt="Nombre del tag del MASR" width="760"></p>
-   <p align="center"><sub><b>Figura 90.</b> Nombre del tag del MASR</sub></p>
+   <p align="center"><sub><b>Figura 73.</b> Nombre del tag del MASR</sub></p>
 
    <p align="center"><img src="img/f91-nueva-variable-del-tipo-motion-instruccion.jpg" alt="Creación del tag del MASR" width="760"></p>
-   <p align="center"><sub><b>Figura 91.</b> Creación del tag del MASR</sub></p>
+   <p align="center"><sub><b>Figura 74.</b> Creación del tag del MASR</sub></p>
 
 > [!WARNING]
 > Nunca uses el mismo tag de instrucción en dos bloques: sus bits de estado se pisan y la lógica falla de forma difícil de diagnosticar.
@@ -578,20 +577,20 @@ Los contactos (condiciones) van a la izquierda del rung y las salidas e instrucc
 1. Agrega un rung con un *Examine On* de `Servo_On` (entrada física, bit 1) y el bloque **MSO** (pestaña *Motion State*):
 
    <p align="center"><img src="img/f92-entrada-asignada-al-boton-fisico-servo.png" alt="Examine On de Servo_On y bloque MSO" width="760"></p>
-   <p align="center"><sub><b>Figura 92.</b> Examine On de Servo_On y bloque MSO</sub></p>
+   <p align="center"><sub><b>Figura 75.</b> Examine On de Servo_On y bloque MSO</sub></p>
 
 2. En *Axis* escoge el eje:
 
    <p align="center"><img src="img/f93-seleccion-del-eje-que-sera-energizado.png" alt="Selección del eje en el MSO" width="760"></p>
-   <p align="center"><sub><b>Figura 93.</b> Selección del eje en el MSO</sub></p>
+   <p align="center"><sub><b>Figura 76.</b> Selección del eje en el MSO</sub></p>
 
 3. Crea su tag:
 
    <p align="center"><img src="img/f94-nombre-asignado-a-la-variable-usada.png" alt="Nombre del tag del MSO" width="760"></p>
-   <p align="center"><sub><b>Figura 94.</b> Nombre del tag del MSO</sub></p>
+   <p align="center"><sub><b>Figura 77.</b> Nombre del tag del MSO</sub></p>
 
    <p align="center"><img src="img/f95-configuracion-de-la-variable-de-tipo.png" alt="Configuración del tag del MSO" width="760"></p>
-   <p align="center"><sub><b>Figura 95.</b> Configuración del tag del MSO</sub></p>
+   <p align="center"><sub><b>Figura 78.</b> Configuración del tag del MSO</sub></p>
 
 4. Haz lo mismo para los otros dos ejes: en dos rungs más o, mejor, con tres MSO en ramas paralelas del mismo rung, ya que un solo pulsador `Servo_On` energiza todos los servomotores.
 
@@ -600,35 +599,35 @@ Los contactos (condiciones) van a la izquierda del rung y las salidas e instrucc
 1. Agrega un rung con un *Examine On* de `Servo_Off` y el bloque **MSF**:
 
    <p align="center"><img src="img/f96-nuevo-examine-on-relacionado-con-el.png" alt="Examine On de Servo_Off y bloque MSF" width="760"></p>
-   <p align="center"><sub><b>Figura 96.</b> Examine On de Servo_Off y bloque MSF</sub></p>
+   <p align="center"><sub><b>Figura 79.</b> Examine On de Servo_Off y bloque MSF</sub></p>
 
 2. Escoge el eje y crea su tag (se muestra el eje X; hazlo también para Y y la banda):
 
    <p align="center"><img src="img/f97-seleccion-del-eje-sobre-el-cual.png" alt="Selección del eje en el MSF" width="760"></p>
-   <p align="center"><sub><b>Figura 97.</b> Selección del eje en el MSF</sub></p>
+   <p align="center"><sub><b>Figura 80.</b> Selección del eje en el MSF</sub></p>
 
    <p align="center"><img src="img/f98-nombre-de-la-variable-que-sera.png" alt="Nombre del tag del MSF" width="760"></p>
-   <p align="center"><sub><b>Figura 98.</b> Nombre del tag del MSF</sub></p>
+   <p align="center"><sub><b>Figura 81.</b> Nombre del tag del MSF</sub></p>
 
    <p align="center"><img src="img/f99-creacion-de-la-nueva-variable-de.png" alt="Creación del tag del MSF" width="760"></p>
-   <p align="center"><sub><b>Figura 99.</b> Creación del tag del MSF</sub></p>
+   <p align="center"><sub><b>Figura 82.</b> Creación del tag del MSF</sub></p>
 
 ### 6.7 El testigo de sistema en marcha
 
 1. En el rung 1, agrega un *Branch* en la salida, después del contacto `START_ALL`:
 
    <p align="center"><img src="img/f100-branch-en-el-bloque-mgsr-de.png" alt="Branch en la salida del rung 1" width="760"></p>
-   <p align="center"><sub><b>Figura 100.</b> Branch en la salida del rung 1</sub></p>
+   <p align="center"><sub><b>Figura 83.</b> Branch en la salida del rung 1</sub></p>
 
 2. Pon en la rama un *Output Energize* con la salida física `Testigo`. Cada vez que se accione `START_ALL` se encienden el testigo y el MGSR al mismo tiempo. En línea se ve así:
 
    <p align="center"><img src="img/f101-testigo-implementado-en-paralelo-a-la.png" alt="Testigo en paralelo con el MGSR" width="760"></p>
-   <p align="center"><sub><b>Figura 101.</b> Testigo en paralelo con el MGSR</sub></p>
+   <p align="center"><sub><b>Figura 84.</b> Testigo en paralelo con el MGSR</sub></p>
 
 3. Con el PAC en línea no se pueden modificar las definiciones de los tags; los tags quedan en modo de observación:
 
    <p align="center"><img src="img/f102-variables-en-modos-de-observacion-mientras.jpg" alt="Program Tags en línea, en modo de observación" width="760"></p>
-   <p align="center"><sub><b>Figura 102.</b> Program Tags en línea, en modo de observación</sub></p>
+   <p align="center"><sub><b>Figura 85.</b> Program Tags en línea, en modo de observación</sub></p>
 
 ### 6.8 Enclavamiento y testigo de parada
 
@@ -636,10 +635,10 @@ Los contactos (condiciones) van a la izquierda del rung y las salidas e instrucc
 2. **Ejercicio:** declara una segunda salida, `Testigo_Parada`, que se encienda con la parada (rung 0) y que impida arrancar: va como *Examine Off* en serie con `START_ALL`. No pueden estar activos la parada y el arranque al mismo tiempo.
 
    <p align="center"><img src="img/f103-enclavamiento-del-testigo.jpg" alt="Enclavamiento del testigo y condición de Testigo_Parada" width="760"></p>
-   <p align="center"><sub><b>Figura 103.</b> Enclavamiento del testigo y condición de Testigo_Parada</sub></p>
+   <p align="center"><sub><b>Figura 86.</b> Enclavamiento del testigo y condición de Testigo_Parada</sub></p>
 
    <p align="center"><img src="img/f104-testigo-parada-accionado-bajo-el-boton.jpg" alt="Testigo_Parada encendido por STOP_ALL" width="760"></p>
-   <p align="center"><sub><b>Figura 104.</b> Testigo_Parada encendido por STOP_ALL</sub></p>
+   <p align="center"><sub><b>Figura 87.</b> Testigo_Parada encendido por STOP_ALL</sub></p>
 
 ```text
  Rung 1
