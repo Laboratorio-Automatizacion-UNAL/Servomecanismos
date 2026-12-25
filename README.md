@@ -30,7 +30,7 @@
 ---
 
 **Programa de Ingeniería Mecatrónica · Facultad de Ingeniería · v2026-2S**<br>
-Profesor: Víctor Hugo Grisales Palacio ([vhgrisalesp@unal.edu.co](mailto:vhgrisalesp@unal.edu.co)) · Monitor: Jorge Nicolás Garzón Acevedo
+Profesor: Víctor Hugo Grisales Palacio ([vhgrisalesp@unal.edu.co](mailto:vhgrisalesp@unal.edu.co)) · Monitor: Jorge Nicolás Garzón Acevedo, autor del diseño de este repositorio ([créditos](#créditos))
 
 | Grupo | Jueves | Viernes |
 | --- | --- | --- |
@@ -146,6 +146,12 @@ Las novedades, documentos y asignaciones se publican en **Google Classroom** y s
 - Este repositorio no contiene ni enlaza instaladores, máquinas virtuales con software, archivos de licencia ni claves.
 - Los nombres de productos y marcas citados pertenecen a sus respectivos titulares y se mencionan solo para identificar los productos.
 - Si encuentras material de terceros sin la atribución debida, repórtalo con un *issue* para revisarlo.
+
+## Créditos
+
+Diseño, creación y organización de este repositorio, actualización de las guías de PAC y servomecanismos y desarrollo del [sitio web de LAB AUTO](https://laboratorio-automatizacion-unal.github.io) con su simulador de PLC: **Jorge Nicolás Garzón Acevedo**, estudiante de Ingeniería Mecatrónica y Monitor Becario Asistente Docente de Servomecanismos ([jngarzona@unal.edu.co](mailto:jngarzona@unal.edu.co) · [LinkedIn](https://www.linkedin.com/in/nicolas-garz%C3%B3n-acevedo/)), con la coordinación del prof. Víctor Hugo Grisales Palacio.
+
+Las guías parten del material de prácticas del laboratorio; la correspondencia con el material original está en [referencias](recursos/referencias.md).
 
 ## Material de apoyo
 
