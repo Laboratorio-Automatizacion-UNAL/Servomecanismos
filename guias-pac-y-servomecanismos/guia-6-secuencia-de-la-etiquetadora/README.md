@@ -24,8 +24,8 @@ Al terminar esta guía podrás:
 
 Una estación aplica pegante "al vuelo" sobre la solapa de cajas que avanzan por una banda transportadora:
 
-<p align="center"><img src="img/f01-etiquetadora-de-cajas.jpg" alt="Etiquetadora de cajas: banda (eje rotacional), sensor de caja, eje lineal que sigue a la caja y cabezal de pegante de dos boquillas (Rockwell Automation, Studio 5000 Level 5)" width="640"></p>
-<p align="center"><sub><b>Figura 1.</b> Etiquetadora de cajas: banda (eje rotacional), sensor de caja, eje lineal que sigue a la caja y cabezal de pegante de dos boquillas (Rockwell Automation, Studio 5000 Level 5)</sub></p>
+<p align="center"><img src="img/f01-etiquetadora-vista-superior.png" alt="Etiquetadora de cajas: banda (eje rotacional), sensor de caja, eje lineal que sigue a la caja y eje del cabezal de pegante" width="640"></p>
+<p align="center"><sub><b>Figura 1.</b> Etiquetadora de cajas vista desde arriba: banda (eje rotacional), sensor de caja, eje lineal que sigue a la caja y eje del cabezal de pegante</sub></p>
 
 - **Banda (eje rotacional, maestro):** mueve las cajas a velocidad constante.
 - **Sensor de caja:** detecta cuándo una caja llega a un punto de la banda.
@@ -90,11 +90,10 @@ Se leen con un *Examine On* y el nombre del tag seguido del bit: por ejemplo, `e
 
 - PAC 1769-L30ERM y computador con Studio 5000.
 
-  <p align="center"><img src="img/f07-segmento-del-controlador-1769-l30rm.png" alt="Controlador 1769-L30ERM" width="320"></p>
-  <p align="center"><sub><b>Figura 7.</b> Controlador 1769-L30ERM</sub></p>
+  <p align="center"><sub>Controlador CompactLogix 1769-L30ERM del tablero asignado</sub></p>
 
   <p align="center"><img src="img/f08-software-studio-5000.jpg" alt="Studio 5000" width="320"></p>
-  <p align="center"><sub><b>Figura 8.</b> Studio 5000</sub></p>
+  <p align="center"><sub><b>Figura 7.</b> Studio 5000</sub></p>
 
 - Por cada eje: servomotor, cable de potencia, cable de realimentación, filtro de línea, cable Ethernet y drive Kinetix 350.
 
@@ -103,25 +102,25 @@ Se leen con un *Examine On* y el nombre del tag seguido del bit: por ejemplo, `e
     <td align="center">
 
 <p align="center"><img src="img/f09-servomotor-mpl-a230p-hj72aa.jpg" alt="Servomotor MPL-A230P-HJ72AA" width="130"></p>
-<p align="center"><sub><b>Figura 9.</b> Servomotor MPL-A230P-HJ72AA</sub></p>
+<p align="center"><sub><b>Figura 8.</b> Servomotor MPL-A230P-HJ72AA</sub></p>
 
 </td>
     <td align="center">
 
 <p align="center"><img src="img/f10-cable-de-potencia.jpg" alt="Cable de potencia" width="150"></p>
-<p align="center"><sub><b>Figura 10.</b> Cable de potencia</sub></p>
+<p align="center"><sub><b>Figura 9.</b> Cable de potencia</sub></p>
 
 </td>
     <td align="center">
 
 <p align="center"><img src="img/f11-cable-para-conexion-del-encoder.png" alt="Cable de realimentación (encoder)" width="170"></p>
-<p align="center"><sub><b>Figura 11.</b> Cable de realimentación (encoder)</sub></p>
+<p align="center"><sub><b>Figura 10.</b> Cable de realimentación (encoder)</sub></p>
 
 </td>
     <td align="center">
 
 <p align="center"><img src="img/f15-driver-2097-v31pr2-lm.jpg" alt="Drive Kinetix 350 2097-V31PR2-LM" width="110"></p>
-<p align="center"><sub><b>Figura 12.</b> Drive Kinetix 350 2097-V31PR2-LM</sub></p>
+<p align="center"><sub><b>Figura 11.</b> Drive Kinetix 350 2097-V31PR2-LM</sub></p>
 
 </td>
   </tr>
@@ -129,13 +128,13 @@ Se leen con un *Examine On* y el nombre del tag seguido del bit: por ejemplo, `e
     <td align="center">
 
 <p align="center"><img src="img/f12-pagina-6.jpg" alt="Filtro de línea" width="200"></p>
-<p align="center"><sub><b>Figura 13.</b> Filtro de línea</sub></p>
+<p align="center"><sub><b>Figura 12.</b> Filtro de línea</sub></p>
 
 </td>
     <td align="center">
 
 <p align="center"><img src="img/f13-filtro-de-linea-industrial-con-entrada.jpg" alt="Filtro de línea con clavija industrial de tres patas" width="200"></p>
-<p align="center"><sub><b>Figura 14.</b> Filtro de línea con clavija industrial de tres patas</sub></p>
+<p align="center"><sub><b>Figura 13.</b> Filtro de línea con clavija industrial de tres patas</sub></p>
 
 </td>
     <td align="center" colspan="2">
@@ -196,7 +195,7 @@ Crea tres variables nuevas:
 - `Aplicar_Pegante`: salida física que muestra cuándo el sistema aplica pegante. Alias: `Local:5:O.Data.2`.
 
 <p align="center"><img src="img/f16-variables-del-programa.jpg" alt="Variables del programa de la etiquetadora" width="760"></p>
-<p align="center"><sub><b>Figura 15.</b> Variables del programa de la etiquetadora</sub></p>
+<p align="center"><sub><b>Figura 14.</b> Variables del programa de la etiquetadora</sub></p>
 
 Revisa el mapa completo de entradas y salidas, porque algunas cambian de bit respecto a la guía 4:
 
@@ -221,7 +220,7 @@ En esta secuencia el mismo eje usa dos veces el mismo tipo de instrucción: Y ti
 1. Abre **Data Types → User-Defined → Bloque_Instrucciones** y cambia el tipo de `MAS` y `MAM` de `MOTION_INSTRUCTION` a **`MOTION_INSTRUCTION[2]`**:
 
    <p align="center"><img src="img/f17-bloque-de-instrucciones-definido-por-el.jpg" alt="Bloque_Instrucciones con MAS y MAM como arreglos MOTION_INSTRUCTION[2]" width="700"></p>
-   <p align="center"><sub><b>Figura 16.</b> Bloque_Instrucciones con MAS y MAM como arreglos MOTION_INSTRUCTION[2]</sub></p>
+   <p align="center"><sub><b>Figura 15.</b> Bloque_Instrucciones con MAS y MAM como arreglos MOTION_INSTRUCTION[2]</sub></p>
 
    > [!NOTE]
    > **Corrección a la guía de 2015.** La guía decía que `MOTION_INSTRUCTION[2]` "crea 3 etiquetas". Crea **2**: los índices `[0]` y `[1]`.
@@ -229,10 +228,10 @@ En esta secuencia el mismo eje usa dos veces el mismo tipo de instrucción: Y ti
 2. Actualiza los MAS que ya tienes: por ejemplo, en el eje X, `eje_X.MAS` pasa a ser `eje_X.MAS[0]`. Haz lo mismo en cada eje.
 
    <p align="center"><img src="img/f18-modificacion-de-bloque-mas.png" alt="Rung de los MAS con los tags actualizados" width="700"></p>
-   <p align="center"><sub><b>Figura 17.</b> Rung de los MAS con los tags actualizados</sub></p>
+   <p align="center"><sub><b>Figura 16.</b> Rung de los MAS con los tags actualizados</sub></p>
 
    <p align="center"><img src="img/f19-enfasis-bloque-mas.jpg" alt="Detalle de los MAS con índice [0]" width="300"></p>
-   <p align="center"><sub><b>Figura 18.</b> Detalle de los MAS con índice [0]</sub></p>
+   <p align="center"><sub><b>Figura 17.</b> Detalle de los MAS con índice [0]</sub></p>
 
 Asignación de índices:
 
@@ -262,32 +261,32 @@ El EQU "abre" el rung solo en su paso; las acciones se ejecutan al entrar y el M
 1. Después de los rungs de los MAS, agrega un rung con un *Examine On* de `Inicio_Operacion`:
 
    <p align="center"><img src="img/f20-boton-de-inicio-de-operacion.png" alt="Examine On de Inicio_Operacion" width="700"></p>
-   <p align="center"><sub><b>Figura 19.</b> Examine On de Inicio_Operacion</sub></p>
+   <p align="center"><sub><b>Figura 18.</b> Examine On de Inicio_Operacion</sub></p>
 
 2. Antes del contacto, agrega un **EQU** (pestaña *Compare*):
 
    <p align="center"><img src="img/f21-bloque-equ.png" alt="EQU antes de Inicio_Operacion" width="700"></p>
-   <p align="center"><sub><b>Figura 20.</b> EQU antes de Inicio_Operacion</sub></p>
+   <p align="center"><sub><b>Figura 19.</b> EQU antes de Inicio_Operacion</sub></p>
 
 3. En *Source A* escribe `step` (la variable de paso); clic derecho sobre el nombre → **New "step"**:
 
    <p align="center"><img src="img/f22-creacion-de-variable-step.png" alt="Menú New 'step' sobre Source A" width="320"></p>
-   <p align="center"><sub><b>Figura 21.</b> Menú New "step" sobre Source A</sub></p>
+   <p align="center"><sub><b>Figura 20.</b> Menú New "step" sobre Source A</sub></p>
 
 4. En *New Tag*, tipo **DINT**, y **Create**:
 
    <p align="center"><img src="img/f23-creacion-de-la-variable.png" alt="Creación de la variable step" width="320"></p>
-   <p align="center"><sub><b>Figura 22.</b> Creación de la variable step</sub></p>
+   <p align="center"><sub><b>Figura 21.</b> Creación de la variable step</sub></p>
 
 5. *Source B* = 0. Al final del rung agrega un **MOV** (pestaña *Move/Logic*):
 
    <p align="center"><img src="img/f24-bloque-mov-de-move-logic.png" alt="Instrucción MOV en la pestaña Move/Logic" width="640"></p>
-   <p align="center"><sub><b>Figura 23.</b> Instrucción MOV en la pestaña Move/Logic</sub></p>
+   <p align="center"><sub><b>Figura 22.</b> Instrucción MOV en la pestaña Move/Logic</sub></p>
 
 6. MOV con *Source* = 1 y *Dest* = `step`: al pulsar `Inicio_Operacion` la secuencia pasa al paso 1.
 
    <p align="center"><img src="img/f25-configuracion-del-bloque-mov.png" alt="Rung del paso 0 completo" width="700"></p>
-   <p align="center"><sub><b>Figura 24.</b> Rung del paso 0 completo</sub></p>
+   <p align="center"><sub><b>Figura 23.</b> Rung del paso 0 completo</sub></p>
 
 Agrega en serie la condición de que los tres ejes estén habilitados (por ejemplo, los `.PC` de los MSO o el estado del eje), para no arrancar la secuencia con los servos apagados.
 
@@ -296,20 +295,20 @@ Agrega en serie la condición de que los tres ejes estén habilitados (por ejemp
 1. Rung con **EQU** `step` = 1 y, en ramas paralelas, un **MAH** para cada eje (el home por defecto es la posición 0):
 
    <p align="center"><img src="img/f26-rutina-de-home.png" alt="Rung del paso 1: EQU y tres MAH" width="700"></p>
-   <p align="center"><sub><b>Figura 25.</b> Rung del paso 1: EQU y tres MAH</sub></p>
+   <p align="center"><sub><b>Figura 24.</b> Rung del paso 1: EQU y tres MAH</sub></p>
 
 2. En otra rama, un **MOV** a 2:
 
    <p align="center"><img src="img/f27-configuracion-bloque-mov-a-paso-2.png" alt="MOV al paso 2 en paralelo con los MAH" width="300"></p>
-   <p align="center"><sub><b>Figura 26.</b> MOV al paso 2 en paralelo con los MAH</sub></p>
+   <p align="center"><sub><b>Figura 25.</b> MOV al paso 2 en paralelo con los MAH</sub></p>
 
 3. Antes del MOV, tres *Examine On* con el `.PC` del MAH de cada eje (para el eje rotacional, `eje_Rotacional.MAH.PC`):
 
    <p align="center"><img src="img/f28-pagina-14.png" alt="Contactos .PC de los MAH antes del MOV" width="320"></p>
-   <p align="center"><sub><b>Figura 27.</b> Contactos .PC de los MAH antes del MOV</sub></p>
+   <p align="center"><sub><b>Figura 26.</b> Contactos .PC de los MAH antes del MOV</sub></p>
 
    <p align="center"><img src="img/f29-configuracion-mediante-process-complete.png" alt="Transición del paso 1: los tres MAH completos" width="560"></p>
-   <p align="center"><sub><b>Figura 28.</b> Transición del paso 1: los tres MAH completos</sub></p>
+   <p align="center"><sub><b>Figura 27.</b> Transición del paso 1: los tres MAH completos</sub></p>
 
 Así la secuencia avanza solo cuando los tres ejes llegaron a home. Con *Homing* *Active/Immediate* (guía 5), el home de cada eje es la posición actual: antes de pulsar `Inicio_Operacion`, lleva X e Y a su posición de reposo.
 
@@ -318,12 +317,12 @@ Así la secuencia avanza solo cuando los tres ejes llegaron a home. Con *Homing*
 1. Rung con **EQU** `step` = 2 y un **MAJ** sobre el eje rotacional:
 
    <p align="center"><img src="img/f30-inicio-de-movimiento-en-el-eje.png" alt="Rung del paso 2: EQU y MAJ del eje rotacional" width="760"></p>
-   <p align="center"><sub><b>Figura 29.</b> Rung del paso 2: EQU y MAJ del eje rotacional</sub></p>
+   <p align="center"><sub><b>Figura 28.</b> Rung del paso 2: EQU y MAJ del eje rotacional</sub></p>
 
 2. Configuración del MAJ:
 
    <p align="center"><img src="img/f31-configuracion-maj.jpg" alt="MAJ de la banda configurado" width="260"></p>
-   <p align="center"><sub><b>Figura 30.</b> MAJ de la banda configurado</sub></p>
+   <p align="center"><sub><b>Figura 29.</b> MAJ de la banda configurado</sub></p>
 
    | Operando | Valor 2015 |
    | --- | --- |
@@ -340,7 +339,7 @@ Así la secuencia avanza solo cuando los tres ejes llegaron a home. Con *Homing*
 3. El jog es indefinido: no termina nunca, por eso la transición usa `.IP`. En paralelo, `[XIC eje_Rotacional.MAJ.IP] [MOV 3 → step]`:
 
    <p align="center"><img src="img/f32-habilitacion-de-bloque-mov-mediante-ip.png" alt="Transición del paso 2 con el bit IP del MAJ" width="760"></p>
-   <p align="center"><sub><b>Figura 31.</b> Transición del paso 2 con el bit IP del MAJ</sub></p>
+   <p align="center"><sub><b>Figura 30.</b> Transición del paso 2 con el bit IP del MAJ</sub></p>
 
 ### 5.7 Paso 3: espera de caja
 
@@ -353,14 +352,14 @@ En la máquina, un sensor réflex simula la detección de la caja. En el Proyect
 En 2015 este paso estaba dentro del rung del paso 3, después del contacto `Sensor_Caja`:
 
 <p align="center"><img src="img/f33-engranaje-electronico-entre-eje-rotacional-y.png" alt="Rung de 2015 con EQU 3, Sensor_Caja y MAG (en esta guía: paso 4, sin el contacto del sensor)" width="760"></p>
-<p align="center"><sub><b>Figura 32.</b> Rung de 2015 con EQU 3, Sensor_Caja y MAG (en esta guía: paso 4, sin el contacto del sensor)</sub></p>
+<p align="center"><sub><b>Figura 31.</b> Rung de 2015 con EQU 3, Sensor_Caja y MAG (en esta guía: paso 4, sin el contacto del sensor)</sub></p>
 
 Rung `[EQU step 4]` con estas ramas en paralelo:
 
 1. **MAG**: esclavo X, maestro el eje rotacional (banda).
 
    <p align="center"><img src="img/f34-configuracion-de-bloque-mag.png" alt="MAG de 2015: esclavo eje X, maestro eje rotacional, relación 2" width="320"></p>
-   <p align="center"><sub><b>Figura 33.</b> MAG de 2015: esclavo eje X, maestro eje rotacional, relación 2</sub></p>
+   <p align="center"><sub><b>Figura 32.</b> MAG de 2015: esclavo eje X, maestro eje rotacional, relación 2</sub></p>
 
    | Operando | Valor 2015 | Comentario |
    | --- | --- | --- |
@@ -380,10 +379,10 @@ Rung `[EQU step 4]` con estas ramas en paralelo:
 2. **MAM** absoluto sobre Y con `eje_Y.MAM[0]`, hasta 55 cm (el recorrido de Y es 60 cm; 55 deja margen frente al límite):
 
    <p align="center"><img src="img/f35-bloque-mam-eje-y.png" alt="MAM de Y en paralelo con el MAG" width="760"></p>
-   <p align="center"><sub><b>Figura 34.</b> MAM de Y en paralelo con el MAG</sub></p>
+   <p align="center"><sub><b>Figura 33.</b> MAM de Y en paralelo con el MAG</sub></p>
 
    <p align="center"><img src="img/f36-configuracion-del-bloque-mam.png" alt="MAM de Y a 55 cm configurado" width="280"></p>
-   <p align="center"><sub><b>Figura 35.</b> MAM de Y a 55 cm configurado</sub></p>
+   <p align="center"><sub><b>Figura 34.</b> MAM de Y a 55 cm configurado</sub></p>
 
    | Operando | Valor 2015 |
    | --- | --- |
@@ -398,17 +397,17 @@ Rung `[EQU step 4]` con estas ramas en paralelo:
 3. **Ventana de pegante.** El pegante solo se aplica entre 10 y 50 cm de Y. Agrega una rama con **GEQ** (límite inferior, *Source A* = `GPSS_eje_Y.ActualPosition`, *Source B* = 10) y **LEQ** (límite superior, *Source A* = `GPSS_eje_Y.ActualPosition`, *Source B* = 50) en serie:
 
    <p align="center"><img src="img/f37-limites-de-aplicacion-de-pegante.jpg" alt="Ventana de pegante con GEQ y LEQ" width="480"></p>
-   <p align="center"><sub><b>Figura 36.</b> Ventana de pegante con GEQ y LEQ</sub></p>
+   <p align="center"><sub><b>Figura 35.</b> Ventana de pegante con GEQ y LEQ</sub></p>
 
    Al final de esa rama, un *Output Energize* con `Aplicar_Pegante`. El piloto se enciende cuando Y está dentro de la ventana:
 
    <p align="center"><img src="img/f38-aplicar-pegante.png" alt="Salida Aplicar_Pegante después de GEQ y LEQ" width="560"></p>
-   <p align="center"><sub><b>Figura 37.</b> Salida Aplicar_Pegante después de GEQ y LEQ</sub></p>
+   <p align="center"><sub><b>Figura 36.</b> Salida Aplicar_Pegante después de GEQ y LEQ</sub></p>
 
 4. **Transición:** en otra rama, `[XIC eje_Y.MAM[0].PC] [MOV 5 → step]`: cuando Y llega a 55 cm, pasa al paso siguiente.
 
    <p align="center"><img src="img/f39-fin-de-desplazamiento-de-eje-y.jpg" alt="Transición con el PC del MAM de Y (en 2015, MOV 4)" width="640"></p>
-   <p align="center"><sub><b>Figura 38.</b> Transición con el PC del MAM de Y (en 2015, MOV 4)</sub></p>
+   <p align="center"><sub><b>Figura 37.</b> Transición con el PC del MAM de Y (en 2015, MOV 4)</sub></p>
 
 > [!TIP]
 > El OTE de `Aplicar_Pegante` está dentro del rung del paso 4: fuera de ese paso la salida queda en 0 aunque Y pase por la ventana al regresar. Es exactamente lo que se quiere: no aplicar pegante en el regreso.
@@ -420,27 +419,27 @@ Antes de regresar los ejes hay que detener sus movimientos: en X el engranaje (*
 1. Rung nuevo con EQU, dos MAS en ramas paralelas y un MOV:
 
    <p align="center"><img src="img/f40-elementos-a-ingresar-en-el-nuevo.png" alt="Elementos del rung del paso 5 (en 2015, paso 4)" width="760"></p>
-   <p align="center"><sub><b>Figura 39.</b> Elementos del rung del paso 5 (en 2015, paso 4)</sub></p>
+   <p align="center"><sub><b>Figura 38.</b> Elementos del rung del paso 5 (en 2015, paso 4)</sub></p>
 
 2. **EQU**: *Source A* = `step`, *Source B* = 5 (en 2015, 4):
 
    <p align="center"><img src="img/f41-comparador-equ.png" alt="EQU del paso 5 (en 2015, 4)" width="280"></p>
-   <p align="center"><sub><b>Figura 40.</b> EQU del paso 5 (en 2015, 4)</sub></p>
+   <p align="center"><sub><b>Figura 39.</b> EQU del paso 5 (en 2015, 4)</sub></p>
 
 3. **MAS de X**: tag `eje_X.MAS[1]`, *Stop Type* **Gear**, *Change Decel* **Yes**, *Decel Rate* 15 % del máximo, *Change Decel Jerk* No, *Decel Jerk* 0.
 
    <p align="center"><img src="img/f42-configuracion-bloque-mas-para-el-eje.png" alt="MAS del eje X con Stop Type Gear" width="320"></p>
-   <p align="center"><sub><b>Figura 41.</b> MAS del eje X con Stop Type Gear</sub></p>
+   <p align="center"><sub><b>Figura 40.</b> MAS del eje X con Stop Type Gear</sub></p>
 
 4. **MAS de Y**: tag `eje_Y.MAS[1]`, *Stop Type* **Move**, *Change Decel* **Yes**, *Decel Rate* 15 % del máximo. En 2015 se puso *Decel Jerk* 15 "para detenerlo más suave"; con perfil trapezoidal no tiene efecto.
 
    <p align="center"><img src="img/f43-configuracion-bloque-mas-para-el-eje.png" alt="MAS del eje Y con Stop Type Move" width="300"></p>
-   <p align="center"><sub><b>Figura 42.</b> MAS del eje Y con Stop Type Move</sub></p>
+   <p align="center"><sub><b>Figura 41.</b> MAS del eje Y con Stop Type Move</sub></p>
 
 5. **Transición**: `[XIC eje_X.MAS[1].PC] [XIC eje_Y.MAS[1].PC] [MOV 6 → step]` (en 2015, MOV 5):
 
    <p align="center"><img src="img/f44-bloque-mov-para-saltar-al-paso.png" alt="Transición del paso 5 con los PC de los dos MAS" width="480"></p>
-   <p align="center"><sub><b>Figura 43.</b> Transición del paso 5 con los PC de los dos MAS</sub></p>
+   <p align="center"><sub><b>Figura 42.</b> Transición del paso 5 con los PC de los dos MAS</sub></p>
 
 El MAS de X es el que importa: sin él, X seguiría engranado a la banda indefinidamente. Y ya terminó su movimiento; su MAS es una protección por si la transición llegara por otro camino.
 
@@ -449,32 +448,32 @@ El MAS de X es el que importa: sin él, X seguiría engranado a la banda indefin
 1. Rung nuevo con EQU (`step` = 6; en 2015, 5), dos MAM en paralelo y, en otra rama, dos *Examine On* en serie con un MOV:
 
    <p align="center"><img src="img/f45-elementos-a-ingresar-en-el-nuevo.png" alt="Elementos del rung del paso 6 (en 2015, paso 5)" width="700"></p>
-   <p align="center"><sub><b>Figura 44.</b> Elementos del rung del paso 6 (en 2015, paso 5)</sub></p>
+   <p align="center"><sub><b>Figura 43.</b> Elementos del rung del paso 6 (en 2015, paso 5)</sub></p>
 
 2. **MAM de X**: tag `eje_X.MAM[1]`, absoluto, posición 0, velocidad, aceleración y desaceleración 15 % del máximo, trapezoidal, jerk 0:
 
    <p align="center"><img src="img/f46-configuracion-bloque-mam-para-el-eje.png" alt="MAM de regreso del eje X" width="250"></p>
-   <p align="center"><sub><b>Figura 45.</b> MAM de regreso del eje X</sub></p>
+   <p align="center"><sub><b>Figura 44.</b> MAM de regreso del eje X</sub></p>
 
 3. **MAM de Y**: igual, con `eje_Y.MAM[1]`:
 
    <p align="center"><img src="img/f47-configuracion-bloque-mam-para-el-eje.png" alt="MAM de regreso del eje Y" width="280"></p>
-   <p align="center"><sub><b>Figura 46.</b> MAM de regreso del eje Y</sub></p>
+   <p align="center"><sub><b>Figura 45.</b> MAM de regreso del eje Y</sub></p>
 
 4. **Transición**: `[XIC eje_X.MAM[1].PC] [XIC eje_Y.MAM[1].PC] [MOV 3 → step]`: cuando los dos ejes llegan a 0, la secuencia vuelve a esperar caja.
 
    <p align="center"><img src="img/f48-bloque-mov-para-saltar-al-paso.png" alt="Transición del paso 6: MOV 3 a step" width="460"></p>
-   <p align="center"><sub><b>Figura 47.</b> Transición del paso 6: MOV 3 a step</sub></p>
+   <p align="center"><sub><b>Figura 46.</b> Transición del paso 6: MOV 3 a step</sub></p>
 
 ### 5.11 Límites de recorrido
 
 La guía de 2015 observó que, al regresar a 0, la posición real quedaba con un pequeño valor negativo y el eje entraba en falla por *soft limit*. La solución fue cambiar *Maximum Negative* de 0 a −1 cm en **Axis Properties → Scaling** de Y y de X:
 
 <p align="center"><img src="img/f49-cambio-soft-travel-limits-para-el.jpg" alt="Soft travel limits del eje Y con Maximum Negative en −1" width="700"></p>
-<p align="center"><sub><b>Figura 48.</b> Soft travel limits del eje Y con Maximum Negative en −1</sub></p>
+<p align="center"><sub><b>Figura 47.</b> Soft travel limits del eje Y con Maximum Negative en −1</sub></p>
 
 <p align="center"><img src="img/f50-cambio-soft-travel-limits-para-el.jpg" alt="Soft travel limits del eje X con Maximum Negative en −1" width="640"></p>
-<p align="center"><sub><b>Figura 49.</b> Soft travel limits del eje X con Maximum Negative en −1</sub></p>
+<p align="center"><sub><b>Figura 48.</b> Soft travel limits del eje X con Maximum Negative en −1</sub></p>
 
 > [!NOTE]
 > **Corrección a la guía de 2015.** No es un parche: es diseño. Un servo real siempre tiene **error de seguimiento** (guía 5) y un pequeño sobrepaso al llegar, así que un límite de software exactamente en la posición de trabajo se dispara tarde o temprano. Los *soft limits* deben quedar **fuera** del rango de trabajo, con un margen mayor que el error máximo que midas, y **dentro** del recorrido mecánico (guía 3). Si la llegada a 0 se pasa más de lo esperado, revisa la sintonía en lugar de ampliar el límite.

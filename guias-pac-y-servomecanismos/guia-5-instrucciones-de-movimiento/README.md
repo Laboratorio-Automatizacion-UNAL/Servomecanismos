@@ -89,8 +89,12 @@ MAM tiene la opción ***Merge***: con *Merge* deshabilitado, cada MAM espera a q
 
 El engranaje electrónico simula un acople mecánico entre dos ejes que **no están acoplados mecánicamente**: el esclavo sigue la posición del maestro multiplicada por una relación.
 
-<p align="center"><img src="img/f06-engranaje-electronico.png" alt="Engranaje electrónico: la posición del maestro, por la relación maestro:esclavo, da la consigna de posición del esclavo" width="520"></p>
-<p align="center"><sub><b>Figura 6.</b> Engranaje electrónico: la posición del maestro, por la relación maestro:esclavo, da la consigna de posición del esclavo</sub></p>
+```mermaid
+flowchart LR
+    M["Posición del eje maestro"] --> R["Relación maestro : esclavo<br/>(sin acople mecánico)"]
+    R --> S["Comando de posición<br/>del eje esclavo"]
+```
+<p align="center"><sub>Engranaje electrónico: el eje esclavo sigue al maestro según una relación programada, sin acople mecánico entre ellos.</sub></p>
 
 La relación se cambia por programa, sin cambiar piñones, y el acople se puede activar y desactivar con la máquina en marcha. Es la base del seguimiento "al vuelo" de la etiquetadora.
 
@@ -99,7 +103,7 @@ La relación se cambia por programa, sin cambiar piñones, y el acople se puede 
 Habilita el engranaje electrónico entre un eje esclavo y un maestro.
 
 <p align="center"><img src="img/f07-bloque-funcional-mag.png" alt="Bloque MAG" width="280"></p>
-<p align="center"><sub><b>Figura 7.</b> Bloque MAG</sub></p>
+<p align="center"><sub><b>Figura 6.</b> Bloque MAG</sub></p>
 
 - *Direction* del esclavo respecto al maestro: **0** mismo sentido, **1** opuesto, **2** invierte el sentido actual, **3** mantiene el actual.
 - *Ratio*: relación de engranaje entre esclavo y maestro.
@@ -121,11 +125,10 @@ Bits de estado de un tag `MOTION_INSTRUCTION`:
 
 - PAC 1769-L30ERM y computador con Studio 5000.
 
-  <p align="center"><img src="img/f08-segmento-del-controlador-1769-l30rm.png" alt="Controlador 1769-L30ERM" width="320"></p>
-  <p align="center"><sub><b>Figura 8.</b> Controlador 1769-L30ERM</sub></p>
+  <p align="center"><sub>Controlador CompactLogix 1769-L30ERM del tablero asignado</sub></p>
 
   <p align="center"><img src="img/f09-software-studio-5000.jpg" alt="Studio 5000" width="320"></p>
-  <p align="center"><sub><b>Figura 9.</b> Studio 5000</sub></p>
+  <p align="center"><sub><b>Figura 7.</b> Studio 5000</sub></p>
 
 - Por cada eje: servomotor, cable de potencia, cable de realimentación, filtro de línea, cable Ethernet y drive Kinetix 350.
 
@@ -134,19 +137,19 @@ Bits de estado de un tag `MOTION_INSTRUCTION`:
     <td align="center">
 
 <p align="center"><img src="img/f10-servomotor-mpl-a230p-hj72aa.jpg" alt="Servomotor MPL-A230P-HJ72AA" width="130"></p>
-<p align="center"><sub><b>Figura 10.</b> Servomotor MPL-A230P-HJ72AA</sub></p>
+<p align="center"><sub><b>Figura 8.</b> Servomotor MPL-A230P-HJ72AA</sub></p>
 
 </td>
     <td align="center">
 
 <p align="center"><img src="img/f11-cable-de-potencia.jpg" alt="Cable de potencia" width="150"></p>
-<p align="center"><sub><b>Figura 11.</b> Cable de potencia</sub></p>
+<p align="center"><sub><b>Figura 9.</b> Cable de potencia</sub></p>
 
 </td>
     <td align="center">
 
 <p align="center"><img src="img/f12-cable-para-conexion-del-encoder.png" alt="Cable de realimentación (encoder)" width="170"></p>
-<p align="center"><sub><b>Figura 12.</b> Cable de realimentación (encoder)</sub></p>
+<p align="center"><sub><b>Figura 10.</b> Cable de realimentación (encoder)</sub></p>
 
 </td>
   </tr>
@@ -154,7 +157,7 @@ Bits de estado de un tag `MOTION_INSTRUCTION`:
     <td align="center">
 
 <p align="center"><img src="img/f13-pagina-10.jpg" alt="Filtro de línea" width="200"></p>
-<p align="center"><sub><b>Figura 13.</b> Filtro de línea</sub></p>
+<p align="center"><sub><b>Figura 11.</b> Filtro de línea</sub></p>
 
 </td>
     <td align="center">
@@ -165,7 +168,7 @@ Bits de estado de un tag `MOTION_INSTRUCTION`:
     <td align="center">
 
 <p align="center"><img src="img/f15-driver-2097-v31pr2-lm.jpg" alt="Drive Kinetix 350 2097-V31PR2-LM" width="110"></p>
-<p align="center"><sub><b>Figura 14.</b> Drive Kinetix 350 2097-V31PR2-LM</sub></p>
+<p align="center"><sub><b>Figura 12.</b> Drive Kinetix 350 2097-V31PR2-LM</sub></p>
 
 </td>
   </tr>
@@ -180,40 +183,40 @@ Cada bloque necesita su tag `MOTION_INSTRUCTION`; crearlos uno por uno es largo 
 1. En el árbol, **Data Types**, clic derecho sobre **User-Defined → New Data Type**:
 
    <p align="center"><img src="img/f16-tipo-de-dato-definido-por-el.jpg" alt="New Data Type sobre User-Defined" width="320"></p>
-   <p align="center"><sub><b>Figura 15.</b> New Data Type sobre User-Defined</sub></p>
+   <p align="center"><sub><b>Figura 13.</b> New Data Type sobre User-Defined</sub></p>
 
 2. Nombre del tipo: **`Bloque_Instrucciones`**. Recuérdalo: lo usarás al crear los tags.
 
    <p align="center"><img src="img/f17-bloque-instrucciones.png" alt="Nombre del tipo de dato Bloque_Instrucciones" width="760"></p>
-   <p align="center"><sub><b>Figura 16.</b> Nombre del tipo de dato Bloque_Instrucciones</sub></p>
+   <p align="center"><sub><b>Figura 14.</b> Nombre del tipo de dato Bloque_Instrucciones</sub></p>
 
 3. Agrega un miembro por instrucción: nombre, tipo `MOTION_INSTRUCTION` y una descripción.
 
    <p align="center"><img src="img/f18-nombre-de-la-etiqueta.png" alt="Nombre del primer miembro" width="700"></p>
-   <p align="center"><sub><b>Figura 17.</b> Nombre del primer miembro</sub></p>
+   <p align="center"><sub><b>Figura 15.</b> Nombre del primer miembro</sub></p>
 
    <p align="center"><img src="img/f19-motion-instruction.png" alt="Tipo MOTION_INSTRUCTION del miembro" width="760"></p>
-   <p align="center"><sub><b>Figura 18.</b> Tipo MOTION_INSTRUCTION del miembro</sub></p>
+   <p align="center"><sub><b>Figura 16.</b> Tipo MOTION_INSTRUCTION del miembro</sub></p>
 
 4. Incluye las instrucciones de la guía 4 (MGSD, MGS, MGSR, MAFR, MASR, MSO, MSF) y las de esta guía (MAS, MAH, MAJ, MAM, MAG). El tipo queda así:
 
    <p align="center"><img src="img/f20-bloque-de-instrucciones.jpg" alt="Tipo de dato Bloque_Instrucciones completo" width="760"></p>
-   <p align="center"><sub><b>Figura 19.</b> Tipo de dato Bloque_Instrucciones completo</sub></p>
+   <p align="center"><sub><b>Figura 17.</b> Tipo de dato Bloque_Instrucciones completo</sub></p>
 
 5. Abre **Tasks → MainTask → MainProgram → Program Tags**:
 
    <p align="center"><img src="img/f21-program-tags.png" alt="Program Tags en el árbol del proyecto" width="320"></p>
-   <p align="center"><sub><b>Figura 20.</b> Program Tags en el árbol del proyecto</sub></p>
+   <p align="center"><sub><b>Figura 18.</b> Program Tags en el árbol del proyecto</sub></p>
 
 6. Crea un tag de tipo `Bloque_Instrucciones` para el grupo y para cada eje: `Drive`, `eje_rotacional`, `eje_x` y `eje_y` (2015). Con el **+** junto al nombre se despliegan sus miembros:
 
    <p align="center"><img src="img/f22-etiquetas-del-programa.png" alt="Tags del programa con los tags de tipo Bloque_Instrucciones" width="760"></p>
-   <p align="center"><sub><b>Figura 21.</b> Tags del programa con los tags de tipo Bloque_Instrucciones</sub></p>
+   <p align="center"><sub><b>Figura 19.</b> Tags del programa con los tags de tipo Bloque_Instrucciones</sub></p>
 
 7. Cada tag trae un miembro por instrucción, con su propio nombre (`Drive.MGSD`, `eje_x.MSO`…). Así el programa queda ordenado:
 
    <p align="center"><img src="img/f23-estructura-de-datos.jpg" alt="Miembros del tag Drive" width="760"></p>
-   <p align="center"><sub><b>Figura 22.</b> Miembros del tag Drive</sub></p>
+   <p align="center"><sub><b>Figura 20.</b> Miembros del tag Drive</sub></p>
 
 > [!TIP]
 > Para tres ejes con varios movimientos del mismo tipo, conviene que algunos miembros sean arreglos: la [guía 4](../guia-4-lenguajes-tags-y-estados-del-eje/README.md#69-resumen-del-programa) propone `UDT_Mov_Eje` con `MAM` y `MAS` de tipo `MOTION_INSTRUCTION[4]`. La [guía 6](../guia-6-secuencia-de-la-etiquetadora/README.md) usa arreglos.
@@ -223,7 +226,7 @@ Cada bloque necesita su tag `MOTION_INSTRUCTION`; crearlos uno por uno es largo 
 Crea en *Program Tags* tres `BOOL` con acceso *Read/Write*: `Axis_Gear`, `Axis_Home` y `Axis_Profile`. Los accionarás con **Ctrl+T**.
 
 <p align="center"><img src="img/f24-entradas-virtuales-declaradas-para-esta-guia.png" alt="Tags de prueba Axis_Gear, Axis_Home y Axis_Profile" width="760"></p>
-<p align="center"><sub><b>Figura 23.</b> Tags de prueba Axis_Gear, Axis_Home y Axis_Profile</sub></p>
+<p align="center"><sub><b>Figura 21.</b> Tags de prueba Axis_Gear, Axis_Home y Axis_Profile</sub></p>
 
 Se muestra cada bloque para el eje X; haz lo mismo con los otros ejes.
 
@@ -232,12 +235,12 @@ Se muestra cada bloque para el eje X; haz lo mismo con los otros ejes.
 1. Rung nuevo con un *Examine On* de `Axis_Home`:
 
    <p align="center"><img src="img/f25-axis-home.jpg" alt="Examine On de Axis_Home" width="560"></p>
-   <p align="center"><sub><b>Figura 24.</b> Examine On de Axis_Home</sub></p>
+   <p align="center"><sub><b>Figura 22.</b> Examine On de Axis_Home</sub></p>
 
 2. Agrega **MAH** (pestaña *Motion Move*). En *Axis* escoge el eje (en 2015, `GPSS_eje_x`) y en *Motion Control* el miembro `eje_x.MAH` del tag creado en 3.1:
 
    <p align="center"><img src="img/f26-seleccion-del-eje-sobre-el-que.jpg" alt="Selección del eje en el MAH" width="500"></p>
-   <p align="center"><sub><b>Figura 25.</b> Selección del eje en el MAH</sub></p>
+   <p align="center"><sub><b>Figura 23.</b> Selección del eje en el MAH</sub></p>
 
 Los motores del laboratorio no tienen finales de carrera. En **Axis Properties → Homing** de cada eje usa *Mode* = *Active*, *Sequence* = *Immediate* y *Home Position* = 0: MAH toma la posición actual como origen, sin mover el eje. Antes de ejecutarlo, lleva el eje (y el gemelo) a la posición que quieres como cero.
 
@@ -246,30 +249,30 @@ Los motores del laboratorio no tienen finales de carrera. En **Axis Properties �
 1. Rung nuevo con un *Examine On* de `Servo_Off` (el mismo pulsador físico del MSF) y el bloque **MAS**:
 
    <p align="center"><img src="img/f27-examine-on-relacionado-con-el-boton.png" alt="Examine On de Servo_Off y bloque MAS" width="760"></p>
-   <p align="center"><sub><b>Figura 26.</b> Examine On de Servo_Off y bloque MAS</sub></p>
+   <p align="center"><sub><b>Figura 24.</b> Examine On de Servo_Off y bloque MAS</sub></p>
 
 2. Escoge el eje y el tag `eje_x.MAS`:
 
    <p align="center"><img src="img/f28-seleccion-del-eje-sobre-el-que.png" alt="Selección del eje en el MAS" width="760"></p>
-   <p align="center"><sub><b>Figura 27.</b> Selección del eje en el MAS</sub></p>
+   <p align="center"><sub><b>Figura 25.</b> Selección del eje en el MAS</sub></p>
 
    <p align="center"><img src="img/f29-etiqueta-motion-instruction-asignada-para-el.jpg" alt="Tag MOTION_INSTRUCTION del MAS" width="760"></p>
-   <p align="center"><sub><b>Figura 28.</b> Tag MOTION_INSTRUCTION del MAS</sub></p>
+   <p align="center"><sub><b>Figura 26.</b> Tag MOTION_INSTRUCTION del MAS</sub></p>
 
 3. *Stop Type*: el tipo de movimiento que se detiene. En 2015 se escogió **Move** (el que hace MAM):
 
    <p align="center"><img src="img/f30-pagina-19.png" alt="Stop Type del MAS" width="760"></p>
-   <p align="center"><sub><b>Figura 29.</b> Stop Type del MAS</sub></p>
+   <p align="center"><sub><b>Figura 27.</b> Stop Type del MAS</sub></p>
 
 4. *Change Decel*: en 2015 se escogió **No**. Recuerda la corrección de 1.1: con *No*, el eje desacelera con la desaceleración máxima configurada.
 
    <p align="center"><img src="img/f31-tasa-de-desaceleracion-seleccionada-para-el.png" alt="Change Decel del MAS" width="760"></p>
-   <p align="center"><sub><b>Figura 30.</b> Change Decel del MAS</sub></p>
+   <p align="center"><sub><b>Figura 28.</b> Change Decel del MAS</sub></p>
 
 5. El rung queda así:
 
    <p align="center"><img src="img/f32-pagina-20.png" alt="Rung de Servo_Off con el MAS configurado" width="760"></p>
-   <p align="center"><sub><b>Figura 31.</b> Rung de Servo_Off con el MAS configurado</sub></p>
+   <p align="center"><sub><b>Figura 29.</b> Rung de Servo_Off con el MAS configurado</sub></p>
 
 ### 3.5 Jog (MAJ)
 
@@ -278,7 +281,7 @@ MAJ mueve el eje a velocidad constante hasta que lo detiene un MAS tipo *Jog* o 
 1. En 2015, el MAJ se puso en el rung de `Servo_On`, para habilitar el eje y arrancarlo con el mismo pulsador:
 
    <p align="center"><img src="img/f33-examine-on-asociado-al-boton-fisico.png" alt="Examine On de Servo_On para el MAJ" width="700"></p>
-   <p align="center"><sub><b>Figura 32.</b> Examine On de Servo_On para el MAJ</sub></p>
+   <p align="center"><sub><b>Figura 30.</b> Examine On de Servo_On para el MAJ</sub></p>
 
    > [!WARNING]
    > **Corrección a la guía de 2015.** No uses el mismo pulsador para habilitar (MSO) y para mover (MAJ): el eje arrancaría en el mismo instante en que se energiza. Pon el MAJ en su propio rung, con un pulsador o tag distinto (por ejemplo `Axis_Jog` o `Inicio_Operacion`), y condiciona el movimiento a que el servo esté habilitado.
@@ -286,30 +289,30 @@ MAJ mueve el eje a velocidad constante hasta que lo detiene un MAS tipo *Jog* o 
 2. Agrega **MAJ** y escoge el eje y el tag `eje_x.MAJ`. *Direction* **0** (adelante), *Speed* **25** con *Speed Units* **% of Maximum**:
 
    <p align="center"><img src="img/f34-definicion-del-bloque-maj.png" alt="Definición del MAJ: eje, dirección y velocidad" width="760"></p>
-   <p align="center"><sub><b>Figura 33.</b> Definición del MAJ: eje, dirección y velocidad</sub></p>
+   <p align="center"><sub><b>Figura 31.</b> Definición del MAJ: eje, dirección y velocidad</sub></p>
 
 3. *Profile*: **Trapezoidal**:
 
    <p align="center"><img src="img/f35-seleccion-de-un-perfil-trapezoidal-para.png" alt="Perfil trapezoidal en el MAJ" width="640"></p>
-   <p align="center"><sub><b>Figura 34.</b> Perfil trapezoidal en el MAJ</sub></p>
+   <p align="center"><sub><b>Figura 32.</b> Perfil trapezoidal en el MAJ</sub></p>
 
 4. *Merge*: **Disabled** (no se combinan perfiles) y *Merge Speed*: **Programmed**:
 
    <p align="center"><img src="img/f36-opcion-merge-deshabilitada.png" alt="Merge deshabilitado en el MAJ" width="760"></p>
-   <p align="center"><sub><b>Figura 35.</b> Merge deshabilitado en el MAJ</sub></p>
+   <p align="center"><sub><b>Figura 33.</b> Merge deshabilitado en el MAJ</sub></p>
 
    <p align="center"><img src="img/f37-velocidad-de-merge-programada.png" alt="Merge Speed Programmed en el MAJ" width="760"></p>
-   <p align="center"><sub><b>Figura 36.</b> Merge Speed Programmed en el MAJ</sub></p>
+   <p align="center"><sub><b>Figura 34.</b> Merge Speed Programmed en el MAJ</sub></p>
 
 5. *Accel Rate* y *Decel Rate*: **10 % of Maximum**:
 
    <p align="center"><img src="img/f38-seleccion-de-tasa-y-unidades-de.png" alt="Aceleración y desaceleración del MAJ" width="760"></p>
-   <p align="center"><sub><b>Figura 37.</b> Aceleración y desaceleración del MAJ</sub></p>
+   <p align="center"><sub><b>Figura 35.</b> Aceleración y desaceleración del MAJ</sub></p>
 
 6. El MAJ queda configurado así:
 
    <p align="center"><img src="img/f39-bloque-funcional-maj-configurado.png" alt="MAJ configurado" width="260"></p>
-   <p align="center"><sub><b>Figura 38.</b> MAJ configurado</sub></p>
+   <p align="center"><sub><b>Figura 36.</b> MAJ configurado</sub></p>
 
 | Operando | Valor 2015 | Comentario |
 | --- | --- | --- |
@@ -327,27 +330,27 @@ Para detener el jog, usa un MAS con *Stop Type* = *Jog*.
 1. Rung nuevo con un *Examine On* de `Axis_Profile` y el bloque **MAM**. Escoge el eje:
 
    <p align="center"><img src="img/f40-asignacion-del-eje-sobre-el-que.png" alt="Selección del eje en el MAM" width="760"></p>
-   <p align="center"><sub><b>Figura 39.</b> Selección del eje en el MAM</sub></p>
+   <p align="center"><sub><b>Figura 37.</b> Selección del eje en el MAM</sub></p>
 
 2. *Profile*: **Trapezoidal**:
 
    <p align="center"><img src="img/f41-perfil-de-movimiento-para-el-bloque.png" alt="Perfil trapezoidal en el MAM" width="760"></p>
-   <p align="center"><sub><b>Figura 40.</b> Perfil trapezoidal en el MAM</sub></p>
+   <p align="center"><sub><b>Figura 38.</b> Perfil trapezoidal en el MAM</sub></p>
 
 3. *Move Type* **0** (absoluto), *Position* **10** (en las unidades del escalado de la guía 3, cm), *Speed* **25 % of Maximum**:
 
    <p align="center"><img src="img/f42-configuracion-de-parametros-del-bloque-funcional.png" alt="Tipo de movimiento, posición y velocidad del MAM" width="760"></p>
-   <p align="center"><sub><b>Figura 41.</b> Tipo de movimiento, posición y velocidad del MAM</sub></p>
+   <p align="center"><sub><b>Figura 39.</b> Tipo de movimiento, posición y velocidad del MAM</sub></p>
 
 4. *Accel Rate* y *Decel Rate* **15 % of Maximum** (perfil simétrico):
 
    <p align="center"><img src="img/f43-configuracion-de-parametros-del-bloque-funcional.png" alt="Aceleración y desaceleración del MAM" width="760"></p>
-   <p align="center"><sub><b>Figura 42.</b> Aceleración y desaceleración del MAM</sub></p>
+   <p align="center"><sub><b>Figura 40.</b> Aceleración y desaceleración del MAM</sub></p>
 
 5. El resto de operandos:
 
    <p align="center"><img src="img/f44-configuracion-de-parametros-del-bloque-funcional.png" alt="Jerk, Merge y demás operandos del MAM" width="760"></p>
-   <p align="center"><sub><b>Figura 43.</b> Jerk, Merge y demás operandos del MAM</sub></p>
+   <p align="center"><sub><b>Figura 41.</b> Jerk, Merge y demás operandos del MAM</sub></p>
 
 | Operando | Valor 2015 | Comentario |
 | --- | --- | --- |
@@ -368,12 +371,12 @@ Para detener el jog, usa un MAS con *Stop Type* = *Jog*.
 1. Rung nuevo con un *Examine On* de `Axis_Gear` y el bloque **MAG**. Escoge el eje esclavo y el maestro. En el ejemplo de 2015, el eje Y es esclavo del eje X:
 
    <p align="center"><img src="img/f45-configuracion-de-parametros-del-bloque-funcional.png" alt="Ejes esclavo y maestro del MAG" width="760"></p>
-   <p align="center"><sub><b>Figura 44.</b> Ejes esclavo y maestro del MAG</sub></p>
+   <p align="center"><sub><b>Figura 42.</b> Ejes esclavo y maestro del MAG</sub></p>
 
 2. Configura el resto:
 
    <p align="center"><img src="img/f46-configuracion-de-parametros-del-bloque-funcional.png" alt="MAG configurado" width="760"></p>
-   <p align="center"><sub><b>Figura 45.</b> MAG configurado</sub></p>
+   <p align="center"><sub><b>Figura 43.</b> MAG configurado</sub></p>
 
 | Operando | Valor 2015 | Comentario |
 | --- | --- | --- |

@@ -86,8 +86,19 @@ Es el controlador de cada tablero del laboratorio. La "M" final de la referencia
 
 ### Composición de un tablero del laboratorio
 
-<p align="center"><img src="img/f11-diagrama-de-red.jpg" alt="Diagrama de red del laboratorio: dos PanelView Plus (A), un computador (B), ocho tableros con PAC (C) conectados por EtherNet/IP, y un drive (D) con su servomotor (E); detalle de los módulos de un tablero numerados del 1 al 7" width="100%"></p>
-<p align="center"><sub>Diagrama de red del laboratorio. Fuente: Guía 0 (2015).</sub></p>
+```mermaid
+flowchart TB
+  A1["A · HMI PanelView Plus"] --- RED
+  B["B · Computador de programación"] --- RED
+  A2["A · HMI PanelView Plus"] --- RED
+  RED(["Red EtherNet/IP del laboratorio"])
+  RED --- C1["C · Tablero con PAC 1769-L30ERM"]
+  RED --- C2["C · Tablero con PAC"]
+  RED --- C3["C · … ocho tableros en total"]
+  C1 --- D["D · Servodrive Kinetix 350"]
+  D <-->|"potencia y realimentación"| E["E · Servomotor MPL"]
+```
+<p align="center"><sub>Diagrama de red del laboratorio, redibujado a partir de la Guía 0 (2015).</sub></p>
 
 | Letra | Equipo |
 | --- | --- |
@@ -98,9 +109,9 @@ Es el controlador de cada tablero del laboratorio. La "M" final de la referencia
 | E | Servomotor MPL-A230P-HJ72AA |
 
 > [!NOTE]
-> **Corrección a la guía de 2015.** El texto original listaba A = PanelView, B = PAC, C = Driver y D = Servomotor, que no coincide con las letras de la figura. La tabla de arriba sigue la figura.
+> **Corrección a la guía de 2015.** El texto original listaba A = PanelView, B = PAC, C = Driver y D = Servomotor, que no coincide con las letras del diagrama de red. La tabla de arriba sigue el diagrama.
 
-Módulos de un tablero, de izquierda a derecha (números 1 a 7 de la figura):
+Módulos de un tablero, de izquierda a derecha:
 
 | # | Módulo | Comentario |
 | --- | --- | --- |

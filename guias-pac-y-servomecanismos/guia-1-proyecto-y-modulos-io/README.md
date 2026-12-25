@@ -33,7 +33,7 @@ Al terminar esta guía podrás:
 
 A lo largo de las guías se configura y programa desde cero una estación que aplica pegante "al vuelo" sobre las solapas de cajas de cartón que avanzan por una banda transportadora. Tiene sensores para detectar la caja, tres servomotores, un cabezal de aplicación de pegante y la banda. El programa se escribe en Ladder (diagrama de escalera), uno de los lenguajes de la IEC 61131-3, e incluye aspectos de seguridad en el propio código.
 
-<p align="center"><img src="img/f03-pagina-4.png" alt="Estación de aplicación de pegante con tres ejes: banda transportadora, eje que sigue a la caja y eje del cabezal" width="600"></p>
+<p align="center"><img src="img/f03-etiquetadora-vista-superior.png" alt="Estación de aplicación de pegante con tres ejes: banda transportadora, eje que sigue a la caja y eje del cabezal" width="600"></p>
 <p align="center"><sub><b>Figura 2.</b> Estación de aplicación de pegante con tres ejes: banda transportadora, eje que sigue a la caja y eje del cabezal</sub></p>
 
 En esta guía no se mueve ningún motor: se hacen las configuraciones mínimas que **todo** proyecto de automatización necesita, sin importar la aplicación final.
